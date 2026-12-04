@@ -88,3 +88,14 @@ Este archivo recoge las decisiones que afectan a todo el producto. Aquí se publ
   - Un adolescente puede rechazar cualquier cosa que le recuerde que necesita algo distinto que el resto de la clase, y "ayúdame" pesa tanto como "adaptar".
   - Que adaptar sea algo que HEROES hace por dentro encaja con "lo que ya es claro se deja igual": unas veces se adapta y otras solo se acompaña, y el estudiante no tiene por qué distinguirlo.
 - **Estado:** vigente
+
+## DEC-15. Se publica en abierto una selección de HEROES en un repositorio aparte
+
+- **Fecha:** 2026-12-04
+- **Decisión:** se publica en abierto el repositorio [`heroes-product-discovery`](https://github.com/marusheena/heroes-product-discovery), con licencia CC BY-NC 4.0. Contiene los insights, la evidencia, las reglas de adaptación de enunciados, cómo se trabaja, una selección de decisiones y los casos de prueba del adaptador. El repositorio de trabajo, con los PRD, las specs y el trabajo en curso, sigue privado. El contenido pasa de uno a otro una vez por semana, con una revisión de privacidad.
+- **Por qué:**
+  - Compartir la investigación con familias, profesionales y equipos que trabajan en educación y neurodiversidad.
+  - Enseñar el método de trabajo como Product Builder: decisiones con su porqué, evidencia comprobada y trabajo con agentes de IA.
+  - Un repositorio aparte, sin historial, protege lo que no se publica: el system prompt del adaptador, el trabajo en curso y los detalles de la observación de campo.
+- **Revisión de privacidad:** hecha por bloques entre el 2026-12-03 y el 2026-12-04, con aprobación de la PM en cada uno. Se ha revisado archivo por archivo lo que se publica. No hay nombres, centros, cursos, asignaturas concretas ni datos de salud, y los detalles de U01 que podían identificarle están quitados. En todo el historial de este repositorio no aparece ningún nombre real.
+- **Estado:** vigente
