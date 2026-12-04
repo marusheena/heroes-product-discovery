@@ -59,6 +59,11 @@ Las fichas se añaden por tandas. Todas las fuentes que citan los insights tiene
 | EV-41 | Sawyer y Palaniappan (2025). Cambios de interfaz y personas autistas | Estudio experimental | Baja | INS-14 |
 | EV-42 | Autism Spectrum Australia (Aspect). Apoyar en los cambios | Guía o divulgación | Baja | INS-14 |
 | EV-43 | Steinbrenner et al. (2020). Prácticas basadas en la evidencia | Revisión sistemática | Alta | IDEA-07, IDEA-08 |
+| EV-44 | Makino et al. (2021). Lo que viven las familias con el diagnóstico | Revisión de alcance | Media | INS-06 |
+| EV-45 | Martinović y Stričević (2016). De dónde sacan la información las familias | Estudio observacional (cualitativo) | Baja | INS-06 |
+| EV-46 | Milosevic et al. (2022). Familias que lo hacen todo solas | Estudio observacional (cualitativo) | Media | INS-06 |
+| EV-47 | Mukherjee y Beresford (2025). Familias de adolescentes autistas | Estudio observacional (cualitativo) | Media | INS-06 |
+| EV-48 | Conrad et al. (2021). Intervenciones mediadas por las familias | Metaanálisis | Alta | INS-06 |
 
 ## Informes de investigación
 
