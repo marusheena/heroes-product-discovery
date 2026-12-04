@@ -29,6 +29,22 @@ Este repositorio publica el discovery de HEROES: la investigación con la que se
 
 ## Cómo leerlo
 
+Todo se organiza en tres escalones, y cada uno se apoya en el anterior:
+
+| | Qué es | Pregunta que responde |
+|---|---|---|
+| **Evidencia** (EV) | Lo que dice un estudio externo | ¿Qué ha demostrado la investigación? |
+| **Insight** (INS) | Un patrón observado en el alumnado, contrastado con esa evidencia | ¿Qué le pasa al alumnado y por qué importa? |
+| **Regla** (R) | Lo que hace HEROES por ese patrón | ¿Qué hacemos entonces? |
+
+Un ejemplo con el lenguaje figurado:
+
+1. **Evidencia:** un metaanálisis encuentra que a las personas autistas les cuesta más comprender el lenguaje figurado (Kalandadze et al., 2018).
+2. **Insight (INS-02):** el problema no es solo empezar una tarea, también acceder al contenido. Una expresión como "se va al garete" puede bloquear un ejercicio de Matemáticas aunque la operación sea fácil.
+3. **Regla (R-07):** el enunciado se reescribe en lenguaje literal, sin metáforas, modismos ni dobles sentidos.
+
+Además:
+
 - **Códigos.** `INS-XX` es un insight, `EV-XX` una ficha de evidencia, `R-XX` una regla de adaptación de enunciados e `IDEA-XX` una idea del backlog del producto.
 - **Dato, inferencia e hipótesis.** Cada documento separa lo que dice una fuente (dato), lo que deducimos para HEROES (inferencia) y lo que observamos pero aún no podemos demostrar (hipótesis).
 - **Confianza de un insight:** alta si coinciden la investigación propia y la literatura; media si solo hay una de las dos o es la observación de un solo caso; baja si es una idea sin contrastar.
