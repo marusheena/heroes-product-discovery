@@ -19,7 +19,13 @@ Este repositorio publica el discovery de HEROES: la investigación con la que se
 | `investigacion/evidencia/informes/` | Informes de investigación que sirven de mapa de fuentes. No son evidencia por sí mismos. |
 | `principios/adaptacion-de-enunciados.md` | 21 reglas para adaptar el enunciado de una tarea o un ejercicio a un formato claro y literal, sin bajar el nivel. Cada regla dice qué hacer, por qué, en qué se apoya, con qué confianza y cómo se comprueba. Las puede usar ya el profesorado o una familia, sin esperar a HEROES. |
 
-Próximamente: la forma de trabajar del proyecto (Spec-Driven Development con agentes de IA, casos de prueba y decisiones).
+### Cómo se trabaja
+
+| Archivo | Qué contiene |
+|---|---|
+| `como-trabajamos.md` | El flujo de Spec-Driven Development, quién decide qué, el nivel de supervisión de los agentes de IA y los límites que no se cruzan. |
+| `decisiones.md` | Una selección de decisiones de producto, cada una con su porqué. Cuando una cambia, la anterior se queda marcada como sustituida. |
+| `adaptador/casos-de-prueba.md` | Los enunciados con los que se prueba el prototipo del adaptador y lo que tiene que salir en cada uno. |
 
 ## Cómo leerlo
 
