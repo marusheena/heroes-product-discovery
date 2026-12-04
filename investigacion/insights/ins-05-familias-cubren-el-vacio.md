@@ -3,7 +3,7 @@ id: INS-05
 titulo: Las familias llenan solas un vacío que el sistema aún no cubre del todo
 estado: borrador
 confianza: alta
-ultima_revision: 2026-10-31
+ultima_revision: 2026-12-04
 relacionados: [INS-06, INS-07]
 ---
 
@@ -26,11 +26,11 @@ Lo hacen sin formación específica, sin distancia emocional y con agotamiento a
 
 ## Qué dice la investigación
 
-- **Dato.** El alumnado autista identificado en enseñanzas no universitarias en España pasó de 19.023 en 2011-2012 a 91.877 en 2023-2024, un 383% más. Alrededor del 85% estudia en centros ordinarios (Autismo España, a partir de datos del Ministerio).
-- **Dato.** En una cohorte de 3.354 personas cuidadoras en Países Bajos, quienes cuidan de personas autistas tenían más estrés y más ansiedad y depresión que quienes cuidan de personas con otras condiciones crónicas (Warreman et al., 2023).
-- **Dato.** En mayo de 2026, Grupo Anaya y Plena Inclusión Madrid presentaron libros de texto en lectura fácil para 3.º y 5.º de Primaria. Según la nota de prensa, es la primera adaptación curricular de una editorial a la accesibilidad cognitiva.
-- **Dato.** En noviembre de 2023, la Comunidad de Madrid planteó subir de cinco a siete plazas las aulas de apoyo para alumnado autista sin añadir profesionales. Lo denunció la comunidad educativa (El Salto, 8 de noviembre de 2023).
-- **Inferencia.** Que los recursos no crecen al ritmo de la demanda se deduce de comparar el crecimiento del alumnado con lo que describen familias y docentes. El caso de Madrid apunta a que, en algunos sitios, los recursos por estudiante incluso se reducen. Es un caso concreto, no una tendencia medida en toda España.
+- **Dato.** El alumnado autista identificado en enseñanzas no universitarias en España pasó de 19.023 en 2011-2012 a 107.977 en 2024-2025, un 467,6 % más. Solo en el último curso creció un 17,5 %. El 85,4 % estudia en educación ordinaria (Autismo España, 2026, a partir de datos del Ministerio; EV-17).
+- **Dato.** En una cohorte de 3.354 personas cuidadoras en Países Bajos, quienes cuidan de personas autistas tenían más estrés y más ansiedad y depresión que quienes cuidan de personas con otras condiciones crónicas (Warreman et al., 2023; EV-18).
+- **Dato.** En mayo de 2026, Grupo Anaya y Plena Inclusión Madrid presentaron libros de texto en lectura fácil para 3.º y 5.º de Primaria. Según la nota de prensa, es la primera adaptación curricular de una editorial a la accesibilidad cognitiva (EV-20).
+- **Dato.** En octubre de 2023, una resolución de la Comunidad de Madrid permitió subir de cinco a siete plazas las aulas de apoyo para alumnado autista, en algunos supuestos y sin añadir profesionales. La denunciaron familias, profesionales y asociaciones, y en junio de 2024 se dejó sin efecto (El Salto, 2023 y 2024; EV-19).
+- **Inferencia.** Que los recursos no crecen al ritmo de la demanda se deduce de comparar el crecimiento del alumnado con lo que describen familias y docentes. El caso de Madrid muestra esa tensión: se intentó atender a más estudiantes con el mismo personal, y la medida se retiró después de las protestas. Es un caso concreto, no una tendencia medida en toda España.
 
 ## Implicación para producto
 
@@ -50,8 +50,9 @@ Lo hacen sin formación específica, sin distancia emocional y con agotamiento a
 
 ## Fuentes
 
-- Autismo España. Datos del alumnado con autismo, curso 2023-2024. https://autismo.org.es/actualidad/noticias/datos-alumnado-autismo-curso-2023-2024/
+- Plaza Sanz, M. (2026). Datos del alumnado con trastorno del espectro del autismo en enseñanzas no universitarias. Curso 2024-2025. Confederación Autismo España. https://autismo.org.es/wp-content/uploads/2026/05/Informe2026_DatosAlumandoNoUniversitarioAutismoCurso2024_2025.pdf
 - Warreman, E. B. et al. (2023). Psychological, behavioural, and physical aspects of caregiver strain in autism-caregivers: a cohort study. *EClinicalMedicine*, 64, 102211. https://doaj.org/article/91af542f3ca4450ba147f554db79e388
 - El Salto (8 de noviembre de 2023). Ayuso aumenta la ratio en las aulas de apoyo para el alumnado con autismo. https://www.elsaltodiario.com/educacion-publica/ayuso-aumenta-ratio-aulas-apoyo-alumnado-autismo
+- El Salto (20 de junio de 2024). La Comunidad de Madrid anuncia que derogará la resolución que aumenta la ratio en las aulas TEA. https://www.elsaltodiario.com/educacion-publica/comunidad-madrid-anuncia-derogara-resolucion-aumentaba-ratio-aulas-tea
 - Plena Inclusión Madrid y Grupo Anaya. Nota de prensa, 12 de mayo de 2026. https://plenainclusionmadrid.org/wp-content/uploads/2026/05/260512_NP_LIBROS-TEXTO-LF.pdf
 - Investigación cualitativa propia (12 participantes).

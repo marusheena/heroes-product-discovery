@@ -3,7 +3,7 @@ id: INS-11
 titulo: El interés propio es la puerta de entrada al aprendizaje
 estado: borrador
 confianza: alta
-ultima_revision: 2026-11-01
+ultima_revision: 2026-12-04
 relacionados: [INS-07, INS-10]
 ---
 
@@ -25,8 +25,8 @@ El rechazo a una tarea que no conecta con su interés se suele leer como pereza 
 
 ## Qué dice la investigación
 
-- Una revisión de 20 estudios con 91 niñas y niños autistas analizó qué pasa al incorporar sus intereses restringidos a la enseñanza. Los 20 estudios encontraron mejoras en el aprendizaje, la participación social o ambas. Los efectos negativos fueron pocos: en un caso bajó el rendimiento y en dos hubo un aumento temporal de conductas repetitivas (Gunn y Delafield-Butt, 2016).
-- Son estudios con muestras pequeñas y, sobre todo, con alumnado de Primaria. Falta evidencia con estudiantes de Secundaria, Bachillerato y FP.
+- Una revisión de 20 estudios con 91 niñas y niños autistas analizó qué pasa al incorporar sus intereses restringidos a la enseñanza. Los 20 estudios encontraron mejoras en el aprendizaje, la participación social o ambas. Los efectos negativos fueron pocos: en un caso bajó el rendimiento y en dos hubo un aumento temporal de conductas repetitivas (Gunn y Delafield-Butt, 2016; EV-27).
+- Son estudios con muestras pequeñas y, sobre todo, con alumnado de Primaria. En Secundaria, una revisión de alcance solo encontró 6 estudios, todos de Estados Unidos, y todos usaban los intereses para corregir la conducta, no para aprender contenido (Tansley, Parsons y Kovshoff, 2021; EV-28). Falta evidencia en Secundaria, Bachillerato y FP.
 
 ## Implicación para producto
 
@@ -41,7 +41,7 @@ El rechazo a una tarea que no conecta con su interés se suele leer como pereza 
 
 - Explicar los conceptos con ejemplos del interés del estudiante.
 - Convertir tareas mecánicas en un reto con un formato que le guste.
-- Convertir los repasos en retos con su interés. La práctica distribuida (repasar en varias sesiones separadas en el tiempo) y las pruebas cortas sobre lo estudiado son las técnicas con más evidencia para fijar el contenido (Dunlosky et al., 2013). Si esos repasos tienen forma de reto conectado con su interés, en lugar de ser mecánicos, fijan el contenido sin saturar. Es una propuesta nuestra, no un resultado medido.
+- Convertir los repasos en retos con su interés. La práctica distribuida (repasar en varias sesiones separadas en el tiempo) y las pruebas cortas sobre lo estudiado son las técnicas con más evidencia para fijar el contenido (Dunlosky et al., 2013; EV-22). Si esos repasos tienen forma de reto conectado con su interés, en lugar de ser mecánicos, fijan el contenido sin saturar. Es una propuesta nuestra, no un resultado medido.
 - Relacionar contenidos de distintas asignaturas para que se vea el conjunto. Puede conectar con la práctica intercalada, pendiente de validar en alumnado autista.
 - Conectar el contenido nuevo con algo que ya conoce y le importa.
 
@@ -59,6 +59,6 @@ El rechazo a una tarea que no conecta con su interés se suele leer como pereza 
 ## Fuentes
 
 - Gunn, K. C. M. & Delafield-Butt, J. T. (2016). Teaching Children With Autism Spectrum Disorder With Restricted Interests: A Review of Evidence for Best Practice. *Review of Educational Research*. https://doi.org/10.3102/0034654315604027
-- How are intense interests used within schools to support inclusion and learning for secondary-aged autistic pupils? A scoping review (2021). *European Journal of Special Needs Education*. https://doi.org/10.1080/08856257.2021.1911520 (pendiente de leer).
+- Tansley, R., Parsons, S. y Kovshoff, H. (2021). How are intense interests used within schools to support inclusion and learning for secondary-aged autistic pupils? A scoping review. *European Journal of Special Needs Education*. https://doi.org/10.1080/08856257.2021.1911520
 - Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J. & Willingham, D. T. (2013). Improving Students' Learning With Effective Learning Techniques. *Psychological Science in the Public Interest*, 14(1), 4-58. https://doi.org/10.1177/1529100612453266
 - Observación de campo (U01).

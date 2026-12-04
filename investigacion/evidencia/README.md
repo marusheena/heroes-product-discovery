@@ -1,6 +1,6 @@
 ---
 estado: borrador
-ultima_revision: 2026-12-03
+ultima_revision: 2026-12-04
 responsable: Maruxa Moreira (PM)
 ---
 
@@ -10,7 +10,7 @@ Una ficha por fuente externa: estudios, revisiones, guías y datos institucional
 
 La investigación propia (familias, aula TEA, docentes y la observación de campo de U01) no va aquí: está en `investigacion/insights/`.
 
-Las fichas se añaden por tandas.
+Las fichas se añaden por tandas. Todas las fuentes que citan los insights tienen ficha.
 
 ## Índice
 
@@ -32,6 +32,33 @@ Las fichas se añaden por tandas.
 | EV-14 | Phung et al. (2021). Agotamiento y shutdown contados por jóvenes autistas | Estudio observacional (cualitativo) | Media | INS-03, INS-13 |
 | EV-15 | Casassus et al. (2019). Percepción del tiempo en autismo | Revisión sistemática | Alta | INS-15 |
 | EV-16 | Lind y Bowler (2010). Recordar el pasado e imaginar el futuro | Estudio experimental | Media | INS-15, INS-03 |
+| EV-17 | Autismo España (2026). Datos del alumnado con autismo, curso 2024-2025 | Dato institucional | Media | INS-05 |
+| EV-18 | Warreman et al. (2023). Sobrecarga de las personas cuidadoras | Estudio observacional (cohorte) | Media | INS-05 |
+| EV-19 | El Salto (2023). Ratio de las aulas TEA en la Comunidad de Madrid | Prensa | Baja | INS-05 |
+| EV-20 | Plena Inclusión Madrid y Grupo Anaya (2026). Libros de texto en lectura fácil | Prensa | Baja | INS-05 |
+| EV-21 | Kotsi et al. (2025). Intervenciones con IA para alumnado autista | Revisión | Media | INS-07 |
+| EV-22 | Dunlosky et al. (2013). Técnicas de estudio eficaces | Revisión narrativa | Media | INS-08, INS-11 |
+| EV-23 | Chien et al. (2014). Atención sostenida en jóvenes autistas | Estudio observacional | Media | INS-09 |
+| EV-24 | Lusic (2010). Descansos sensoriales y tiempo en la tarea | Estudio de caso (tesis) | Baja | INS-09 |
+| EV-25 | Stango et al. (2024). Descansos programados frente a descansos como respuesta | Estudio de caso | Baja | INS-09 |
+| EV-26 | Olde Dubbelink y Geurts (2017). Planificación en el autismo | Metaanálisis | Alta | INS-10 |
+| EV-27 | Gunn y Delafield-Butt (2016). Enseñar a partir de los intereses | Revisión | Media | INS-11 |
+| EV-28 | Tansley, Parsons y Kovshoff (2021). Intereses intensos en Secundaria | Revisión de alcance | Media | INS-11 |
+| EV-29 | Lage, Smith y Lawson (2024). Flexibilidad cognitiva en el autismo | Metaanálisis | Alta | INS-12, INS-13 |
+| EV-30 | Jenkinson, Milne y Thompson (2020). Intolerancia a la incertidumbre y ansiedad | Metaanálisis | Alta | INS-12 |
+| EV-31 | Buckle et al. (2021). Inercia autista contada en primera persona | Estudio observacional (cualitativo) | Media | INS-13 |
+| EV-32 | Rapaport et al. (2023). Vivir en extremos: empezar y parar | Estudio observacional (cualitativo) | Media | INS-13 |
+| EV-33 | Lai et al. (2017). Función ejecutiva en niñas, niños y adolescentes autistas | Metaanálisis | Alta | INS-13 |
+| EV-34 | Murray, Lesser y Lawson (2005). Monotropismo | Artículo teórico | Baja | INS-13 |
+| EV-35 | Vasquez et al. (2017). Avisar antes de interrumpir | Estudio de caso | Baja | INS-13 |
+| EV-36 | Mouzakes y Thompson (2025). Agendas visuales y transiciones | Revisión | Media | INS-13 |
+| EV-37 | American Psychiatric Association (2013). DSM-5, criterio B2 | Dato institucional | Media | INS-14 |
+| EV-38 | Stack, Symonds y Kinsella (2021). El paso a Secundaria contado por el alumnado autista | Revisión sistemática | Alta | INS-14 |
+| EV-39 | Sideropoulos et al. (2024). Ansiedad en el paso a Secundaria | Estudio observacional | Media | INS-14 |
+| EV-40 | Uljarević et al. (2017). Insistencia en lo igual y ansiedad | Estudio observacional | Media | INS-14 |
+| EV-41 | Sawyer y Palaniappan (2025). Cambios de interfaz y personas autistas | Estudio experimental | Baja | INS-14 |
+| EV-42 | Autism Spectrum Australia (Aspect). Apoyar en los cambios | Guía o divulgación | Baja | INS-14 |
+| EV-43 | Steinbrenner et al. (2020). Prácticas basadas en la evidencia | Revisión sistemática | Alta | IDEA-07, IDEA-08 |
 
 ## Informes de investigación
 

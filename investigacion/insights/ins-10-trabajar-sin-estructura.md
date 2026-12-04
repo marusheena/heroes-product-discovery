@@ -3,7 +3,7 @@ id: INS-10
 titulo: Sin una estructura clara, el trabajo no arranca o se desordena
 estado: borrador
 confianza: alta
-ultima_revision: 2026-11-01
+ultima_revision: 2026-12-04
 relacionados: [INS-01, INS-02, INS-11]
 ---
 
@@ -27,7 +27,7 @@ Los trabajos largos y los exámenes de desarrollo pesan mucho en la nota. Un enu
 
 ## Qué dice la investigación
 
-- Un meta-análisis de 50 estudios, con 1.755 personas autistas y 1.642 sin autismo, encontró dificultades de planificación en el autismo, con un tamaño del efecto moderado (g = 0,52; 0,37 tras corregir el sesgo de publicación). La edad, el tipo de tarea y el CI no explicaban las diferencias entre estudios (Olde Dubbelink y Geurts, 2017).
+- Un meta-análisis de 50 estudios, con 1.755 personas autistas y 1.642 sin autismo, encontró dificultades de planificación en el autismo, con un tamaño del efecto medio (g = 0,52) que queda en pequeño (0,37) al corregir el sesgo de publicación. La edad, el tipo de tarea y el CI no explicaban las diferencias entre estudios (Olde Dubbelink y Geurts, 2017; EV-26).
 
 ## Implicación para producto
 

@@ -3,7 +3,7 @@ id: INS-03
 titulo: La memoria de contexto académico no persiste fuera del aula
 estado: borrador
 confianza: alta
-ultima_revision: 2026-12-03
+ultima_revision: 2026-12-04
 relacionados: [INS-01, INS-02, INS-04, INS-15]
 ---
 
@@ -32,6 +32,7 @@ Un mensaje en la plataforma del centro que diga "como os dije hoy en clase" es i
 - Ante un evento real en su aula, niñas y niños autistas de 11 a 14 años contaron menos cosas cuando se les pidió que lo contaran libremente, pero con preguntas guiadas recordaron lo mismo que el otro grupo (McCrory, Henry y Happé, 2007; EV-11).
 - **Inferencia:** "¿qué has hecho hoy?" es una pregunta de recuerdo libre. "No me acuerdo" probablemente significa "no puedo sacarlo sin ayuda", no "no lo aprendí". Esto cubre en parte lo explicado en clase, que antes no tenía respaldo.
 - Recuperar recuerdos propios depende de la función ejecutiva: en niñas, niños y adolescentes autistas de 8 a 17 años, el rendimiento se relacionó con la flexibilidad y la fluidez verbal (Goddard et al., 2014; EV-12).
+- Personas adultas autistas recordaron menos acontecimientos concretos de su propio pasado que el grupo de comparación (Lind y Bowler, 2010; EV-16). Mide recuerdos personales en personas adultas, no lo explicado en clase.
 - **Hipótesis, sin estudio directo: modo ahorro de energía.** Después de un día de mucha carga, el estudiante ahorra energía: se retira, habla menos, y recordar y contar quedan para más tarde. No es borrar, es dejarlo para luego. Hay estudios sobre las piezas, pero ninguno que las una con lo que se cuenta en casa: el camuflaje deja a las alumnas autistas agotadas al llegar a casa (Halsall, Clarke y Crane, 2021; EV-13), y en un shutdown hablar puede no ser posible (Phung et al., 2021; EV-14).
 - *Antes este insight decía que el reset podía ser un mecanismo de autoprotección. Un informe de investigación del 2026-12-03 no encontró ningún estudio que plantee el olvido como protección. Se sustituye por la hipótesis del ahorro de energía, que encaja mejor con la evidencia (`investigacion/evidencia/informes/2026-12-03-por-que-no-cuenta-en-casa.md`).*
 
@@ -75,6 +76,7 @@ Un mensaje en la plataforma del centro que diga "como os dije hoy en clase" es i
 - Bowler, D. M., Matthews, N. J. y Gardiner, J. M. (1997). Asperger's syndrome and memory: Similarity to autism but not amnesia. *Neuropsychologia*, 35, 65-70. https://doi.org/10.1016/S0028-3932(96)00054-1
 - McCrory, E., Henry, L. A. y Happé, F. (2007). Eye-witness memory and suggestibility in children with Asperger syndrome. *Journal of Child Psychology and Psychiatry*, 48(5), 482-489. https://doi.org/10.1111/j.1469-7610.2006.01715.x
 - Goddard, L., Dritschel, B., Robinson, S. y Howlin, P. (2014). Development of autobiographical memory in children with autism spectrum disorders. *Development and Psychopathology*, 26(1), 215-228. https://doi.org/10.1017/S0954579413000904
+- Lind, S. E. y Bowler, D. M. (2010). Episodic memory and episodic future thinking in adults with autism. *Journal of Abnormal Psychology*, 119(4), 896-905. https://doi.org/10.1037/a0020631
 - Halsall, J., Clarke, C. y Crane, L. (2021). "Camouflaging" by adolescent autistic girls who attend both mainstream and specialist resource classes. *Autism*, 25(7), 2074-2086. https://doi.org/10.1177/13623613211012819
 - Phung, J., Penner, M., Pirlot, C. y Welch, C. (2021). What I Wish You Knew: Insights on Burnout, Inertia, Meltdown, and Shutdown From Autistic Youth. *Frontiers in Psychology*, 12, 741421. https://doi.org/10.3389/fpsyg.2021.741421
 - Investigación cualitativa propia (12 participantes) y observación de campo (U01).

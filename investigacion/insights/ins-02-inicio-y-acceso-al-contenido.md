@@ -3,7 +3,7 @@ id: INS-02
 titulo: El problema es doble, inicio y acceso al contenido
 estado: borrador
 confianza: alta
-ultima_revision: 2026-10-31
+ultima_revision: 2026-12-04
 relacionados: [INS-01, INS-03]
 ---
 
@@ -25,7 +25,7 @@ Si solo se ayuda a empezar, el estudiante empieza y vuelve a bloquearse en cuant
 
 ## Qué dice la investigación
 
-- Un estudio con 243 personas autistas (153 adultas y 90 adolescentes) en Reino Unido, España y Bulgaria comparó textos originales con textos simplificados por una herramienta automática. Con los simplificados respondieron bien más preguntas (media de 11,2 frente a 10,0; p < 0,001) y los valoraron como más fáciles de entender. El efecto se mantuvo por edades y países, salvo en el grupo de adolescentes de Bulgaria (Cerga-Pashoja et al., 2019).
+- Un estudio con 243 personas autistas (153 adultas y 90 adolescentes) en Reino Unido, España y Bulgaria comparó textos originales con textos simplificados por una herramienta automática. Con los simplificados respondieron bien más preguntas (media de 11,2 frente a 10,0; p < 0,001) y los valoraron como más fáciles de entender. El efecto se mantuvo por edades y países, salvo en el grupo de adolescentes de Bulgaria (Cerga-Pashoja et al., 2019; EV-04).
 - La herramienta se llama Open Book y salió del proyecto europeo FIRST, con equipos de Reino Unido, España y Bulgaria. Detecta obstáculos del texto y los transforma: divide frases largas o con varias oraciones coordinadas (menos de 15 palabras), parte párrafos largos, quita puntuación poco habitual, sustituye palabras raras o con varios significados por sinónimos sencillos, explica modismos y metáforas, desarrolla siglas y resuelve a qué se refieren los pronombres. Ofrece definiciones, imágenes, resumen y ajustes de color y formato, y permite que una familia o docente corrija el resultado (Cerga-Pashoja et al., 2019). El artículo la describe como plataforma abierta y gratuita, pero no dice cómo acceder a ella.
 
 ## Implicación para producto

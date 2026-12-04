@@ -3,7 +3,7 @@ id: INS-07
 titulo: La solución que imaginan siempre es la misma, una acompañante
 estado: borrador
 confianza: media
-ultima_revision: 2026-10-31
+ultima_revision: 2026-12-04
 relacionados: [INS-05]
 ---
 
@@ -25,7 +25,7 @@ Define cómo tiene que sentirse HEROES. Si se percibe como otra herramienta de t
 
 ## Qué dice la investigación
 
-- Una revisión de 13 estudios sobre intervenciones con IA para alumnado autista parte de la idea de que este alumnado suele preferir la tecnología por su predictibilidad y por la ausencia de demandas sociales (Kotsi et al., 2025). La revisión lo presenta como punto de partida, no lo pone a prueba.
+- Una revisión de 13 estudios sobre intervenciones con IA para alumnado autista parte de la idea de que este alumnado suele preferir la tecnología por su predictibilidad y por la ausencia de demandas sociales (Kotsi et al., 2025; EV-21). La revisión lo presenta como punto de partida: no lo pone a prueba ni dice de qué estudio sale.
 
 ## Implicación para producto
 

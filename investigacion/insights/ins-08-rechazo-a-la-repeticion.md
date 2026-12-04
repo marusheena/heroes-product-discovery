@@ -3,7 +3,7 @@ id: INS-08
 titulo: El rechazo a la repetición innecesaria
 estado: borrador
 confianza: media
-ultima_revision: 2026-10-31
+ultima_revision: 2026-12-04
 relacionados: [INS-01]
 ---
 
@@ -25,7 +25,7 @@ El rechazo se suele leer como conducta disruptiva o falta de voluntad. En realid
 
 No hemos encontrado todavía un estudio específico sobre este patrón en alumnado autista. Hay que buscarlo.
 
-**Inferencia por revisar.** La práctica espaciada (Dunlosky et al., 2013) recomienda volver sobre un contenido varias veces separadas en el tiempo. Parece compatible con este patrón: lo que se rechaza es repetir lo mismo muchas veces seguidas, no volver a ello días después.
+**Inferencia por revisar.** La práctica espaciada (Dunlosky et al., 2013; EV-22) recomienda volver sobre un contenido varias veces separadas en el tiempo. Parece compatible con este patrón: lo que se rechaza es repetir lo mismo muchas veces seguidas, no volver a ello días después.
 
 ## Implicación para producto
 

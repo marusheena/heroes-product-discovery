@@ -1,6 +1,6 @@
 ---
 estado: borrador
-ultima_revision: 2026-12-01
+ultima_revision: 2026-12-04
 responsable: Maruxa Moreira (PM)
 relacionados: [INS-01, INS-02, INS-10, INS-12]
 ---

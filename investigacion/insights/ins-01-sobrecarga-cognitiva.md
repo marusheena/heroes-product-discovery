@@ -3,7 +3,7 @@ id: INS-01
 titulo: Sobrecarga cognitiva por acumulación
 estado: borrador
 confianza: alta
-ultima_revision: 2026-12-03
+ultima_revision: 2026-12-04
 relacionados: [INS-04, INS-08, INS-09]
 ---
 
@@ -25,9 +25,10 @@ Ver todas las tareas pendientes de golpe basta para bloquear al estudiante antes
 
 ## Qué dice la investigación
 
-- La memoria de trabajo es la capacidad de mantener información activa mientras se usa. En un estudio con neuroimagen, cuando la tarea se hacía más difícil, el cerebro de jóvenes con desarrollo típico aumentaba la activación en las áreas de memoria de trabajo. En jóvenes autistas esa activación apenas aumentaba (Vogan et al., 2018). Es un dato de un estudio concreto; que explique el colapso en casa es una inferencia.
+- La memoria de trabajo es la capacidad de mantener información activa mientras se usa. En un estudio con neuroimagen, cuando la tarea se hacía más difícil, el cerebro de jóvenes con desarrollo típico aumentaba la activación en las áreas de memoria de trabajo. En jóvenes autistas esa activación apenas aumentaba (Vogan et al., 2018; EV-01). Es un dato de un estudio concreto; que explique el colapso en casa es una inferencia.
 - Los problemas de memoria de trabajo son frecuentes en varias condiciones del neurodesarrollo. El TDAH es la que más claramente los muestra; en el autismo suelen estar afectados, aunque el diseño de la prueba influye mucho en los resultados; en la dislexia están bien documentados en lo fonológico. En población general, estos problemas se asocian a peores resultados de aprendizaje y hacen más difícil mantener activo el objetivo de la tarea y pasar de una parte a otra. La revisión conecta estas ideas generales con el alumnado neurodivergente, pero no las demuestra para cada condición (Le Cunff et al., 2024; EV-02).
 - Una guía del programa REAACT de la Universidad de Pittsburgh describe que las fuentes de carga se suman (lo social, lo sensorial, las emociones, las tareas, el cansancio) y que las personas autistas y neurodivergentes podrían ser más propensas a la sobrecarga. Es divulgación, sin estudios citados (EV-03).
+- Alumnas autistas de 12 a 15 años que ocultan sus dificultades en clase describen agotamiento al llegar a casa, junto con ansiedad, irritabilidad y dolores de estómago (Halsall, Clarke y Crane, 2021; EV-13). Es un estudio cualitativo con 8 alumnas. Que sea la carga del día acumulada es una inferencia nuestra.
 
 ## Implicación para producto
 
@@ -58,5 +59,6 @@ Ver todas las tareas pendientes de golpe basta para bloquear al estudiante antes
 
 - Vogan, V. M., Morgan, B. R., Lee, W., Powell, T. L., Smith, M. L. & Taylor, M. J. (2018). Load matters: neural correlates of verbal working memory in children with autism spectrum disorder. *Journal of Neurodevelopmental Disorders*. https://doi.org/10.1186/s11689-018-9236-y
 - Le Cunff, A.-L. et al. (2024). Neurophysiological measures and correlates of cognitive load in ADHD, ASD and dyslexia: a scoping review and research recommendations. *European Journal of Neuroscience*. https://onlinelibrary.wiley.com/doi/10.1111/ejn.16201
+- Halsall, J., Clarke, C. y Crane, L. (2021). "Camouflaging" by adolescent autistic girls who attend both mainstream and specialist resource classes. *Autism*, 25(7), 2074-2086. https://doi.org/10.1177/13623613211012819
 - REAACT Research Program, Universidad de Pittsburgh. Overload in autistic brains. https://www.reaact.pitt.edu/ProTips_Overload
 - Investigación cualitativa propia (12 participantes) y observación de campo (U01). Documento "Autismo y aprendizaje académico: patrones comunes y evidencias".
