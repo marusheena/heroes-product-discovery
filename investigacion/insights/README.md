@@ -12,7 +12,7 @@ Cada archivo de esta carpeta es un insight, con su ID, su confianza y sus fuente
 
 La investigación propia se hizo con alumnado autista: la observación de campo, las familias, el aula TEA y el profesorado hablan de estudiantes autistas. Por eso los insights hablan de autismo.
 
-Pero varias de las barreras que describen no son exclusivas del autismo. Las dificultades de función ejecutiva y de memoria de trabajo aparecen también en el alumnado con TDAH o dislexia, según la revisión de Le Cunff et al. (2024) citada en el INS-01 (pendiente de comprobar en el texto completo, ver EV-02). Bloquearse al empezar, perder el hilo entre clase y casa o saturarse con demasiadas tareas a la vez son barreras que muchas familias de alumnado neurodivergente reconocen.
+Pero varias de las barreras que describen no son exclusivas del autismo. Las dificultades de función ejecutiva y de memoria de trabajo aparecen también en el alumnado con TDAH o dislexia, como recoge la revisión de Le Cunff et al. (2024) citada en el INS-01 (EV-02). Bloquearse al empezar, perder el hilo entre clase y casa o saturarse con demasiadas tareas a la vez son barreras que muchas familias de alumnado neurodivergente reconocen.
 
 Lo que sabemos y lo que no:
 

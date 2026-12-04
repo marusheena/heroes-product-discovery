@@ -33,7 +33,7 @@ Si solo se ayuda a empezar, el estudiante empieza y vuelve a bloquearse en cuant
 - La adaptación del contenido es parte del núcleo de HEROES, no un extra. El flujo es: contenido tal como llega → adaptación → acción ejecutable.
 - La adaptación sigue reglas fijas: jerarquía con negritas, números y viñetas, anclas numéricas y lenguaje directo. Más estructura, no más color.
 - El formato del material cambia según el formato del examen: flashcards si es tipo test, respuestas modelo de 2 o 3 líneas si son preguntas cortas.
-- Es la base del proyecto 1 del curso C11 (adaptador de enunciados), y sus evals salen de estas reglas. La lista de obstáculos de Open Book es un buen punto de partida para esas reglas.
+- Es la base del adaptador de enunciados, y sus evals salen de estas reglas. La lista de obstáculos de Open Book es un buen punto de partida para esas reglas.
 - HEROES enseña a preparar exámenes de desarrollo, como los de Bachillerato o la PAU: cómo estructurar una respuesta larga a partir de un número fijo de puntos memorables.
 
 ## Qué ayuda en la práctica

@@ -39,7 +39,7 @@ Incluye niñas, niños, adolescentes y personas adultas.
 
 **Inferencia:**
 - Respalda la parte del INS-03 que habla de **tareas y fechas**: acordarse al llegar a casa de qué hay que hacer, y sobre todo de lo que toca en un momento concreto (el examen del viernes). No respalda la parte de **lo explicado en clase**, que es otro tipo de memoria.
-- La dificultad grande con lo basado en el tiempo encaja con el INS-15, pendiente de escribir: lo lejano es abstracto y lo concreto es la víspera.
+- La dificultad grande con lo basado en el tiempo encaja con el INS-15: lo lejano es abstracto y lo concreto es la víspera.
 - Apoya que el planificador guarde las fechas y avise en el momento, en lugar de esperar que el estudiante las recuerde.
 
 ## Fiabilidad

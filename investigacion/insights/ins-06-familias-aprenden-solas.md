@@ -31,7 +31,7 @@ No hemos encontrado un estudio que mida cuánto tardan las familias en descubrir
 - HEROES puede convertirse en el lugar donde esos patrones se recogen y se devuelven a las familias de forma práctica.
 - Cada familia que usa HEROES aporta señal, siempre anonimizada y con su consentimiento.
 - HEROES recoge patrones nuevos que hoy no conocemos, para mejorar y escalar. Cada patrón nuevo pasa una verificación de pruebas y el OK de la PM antes de entrar en esta carpeta.
-- Es la base del proyecto 3 del curso C11: un chatbot que responde "¿qué sabemos de X?" con estos insights y sus fuentes.
+- Es la base de un chatbot que responde "¿qué sabemos de X?" con estos insights y sus fuentes.
 
 ## Lo que no sabemos
 

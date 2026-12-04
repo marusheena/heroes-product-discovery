@@ -30,6 +30,8 @@ Las fichas se añaden por tandas.
 | EV-12 | Goddard et al. (2014). Memoria autobiográfica | Estudio observacional | Media | INS-03 |
 | EV-13 | Halsall, Clarke y Crane (2021). Camuflaje y agotamiento después de clase | Estudio observacional (cualitativo) | Media | INS-03, INS-01 |
 | EV-14 | Phung et al. (2021). Agotamiento y shutdown contados por jóvenes autistas | Estudio observacional (cualitativo) | Media | INS-03, INS-13 |
+| EV-15 | Casassus et al. (2019). Percepción del tiempo en autismo | Revisión sistemática | Alta | INS-15 |
+| EV-16 | Lind y Bowler (2010). Recordar el pasado e imaginar el futuro | Estudio experimental | Media | INS-15, INS-03 |
 
 ## Informes de investigación
 
