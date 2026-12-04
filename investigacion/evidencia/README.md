@@ -64,6 +64,8 @@ Las fichas se añaden por tandas. Todas las fuentes que citan los insights tiene
 | EV-46 | Milosevic et al. (2022). Familias que lo hacen todo solas | Estudio observacional (cualitativo) | Media | INS-06 |
 | EV-47 | Mukherjee y Beresford (2025). Familias de adolescentes autistas | Estudio observacional (cualitativo) | Media | INS-06 |
 | EV-48 | Conrad et al. (2021). Intervenciones mediadas por las familias | Metaanálisis | Alta | INS-06 |
+| EV-49 | Fernández Cerero et al. (2024). Familias y deberes en Secundaria | Estudio observacional (cualitativo) | Baja | INS-05, INS-06 |
+| EV-50 | Merino Martínez et al. (2026). Lo que necesitan las familias en atención temprana en España | Estudio observacional (cualitativo) | Media | INS-06 |
 
 ## Informes de investigación
 

@@ -2,7 +2,7 @@
 id: INS-06
 titulo: Las familias aprenden solas porque nadie comparte los patrones
 estado: borrador
-confianza: media
+confianza: alta
 ultima_revision: 2026-12-04
 relacionados: [INS-05]
 ---
@@ -28,7 +28,9 @@ Cada familia empieza desde cero y aprende a destiempo, cuando el problema ya ha 
 - **Aprenden por su cuenta y de otras familias.** En entrevistas en Croacia y en el Reino Unido, las familias cuentan que tienen que "escarbar" la información, que internet las confunde porque las respuestas se contradicen, y que valoran lo que leen según cómo evoluciona su hija o hijo: ensayo y error. "Todo lo que hemos hecho, lo hemos hecho nosotros". La fuente más útil son otras familias (Martinović y Stričević, 2016, EV-45; Milosevic et al., 2022, EV-46). Son estudios pequeños, pero describen lo mismo que nuestras familias.
 - **Lo aprendido caduca.** Familias de adolescentes autistas cuentan que lo que habían aprendido en la infancia dejó de funcionar en la adolescencia, y que casi no encontraron apoyo profesional en esa etapa (Mukherjee y Beresford, 2025; EV-47). Cada etapa obliga a aprender otra vez.
 - **Cuando saben qué hacer, algo mejora.** Un metaanálisis de 30 ensayos encuentra que, cuando se enseña a las familias a aplicar estrategias en casa, mejoran las conductas disruptivas (efecto moderado) y algo la adaptación del día a día. Los estudios son casi todos con niñas y niños pequeños y la certeza es baja en la mayoría de los resultados (Conrad et al., 2021; EV-48).
-- **Lo que no hemos encontrado:** ningún estudio que mida cuánto tardan las familias en descubrir estas estrategias, ni sobre el apoyo a las familias en las tareas escolares. Está pendiente de leer un estudio español de 2026 sobre lo que necesitan las familias en la atención temprana (Merino Martínez, Virtus-Palacios y Cuesta Gómez, *Journal of Autism and Developmental Disorders*); solo hemos visto una reseña.
+- **También en España, ahora.** En grupos focales con 39 familiares y 37 profesionales de atención temprana de varias zonas de España, las familias cuentan que tras el diagnóstico no saben "por dónde tirar", que coordinan ellas lo que los servicios no coordinan y que el contacto con otras familias reduce el aislamiento (Merino Martínez, Virtus-Palacios y Cuesta Gómez, 2026; EV-50). Es la etapa de menores de tres años.
+- **Los deberes, en manos de las familias.** En Sevilla, el 85,7 % de 42 familias de estudiantes autistas de Secundaria se ocupa de los deberes, y ayudan más las que tienen estudios superiores. Lo que funciona en casa depende de lo que cada familia sabe y puede (Fernández Cerero et al., 2024; EV-49). Es un estudio pequeño y con incoherencias en el texto.
+- **Lo que no hemos encontrado:** ningún estudio que mida cuánto tardan las familias en descubrir estas estrategias, ni ninguno que mida qué información reciben las familias para apoyar las tareas escolares.
 
 ## Implicación para producto
 
@@ -44,7 +46,7 @@ Cada familia empieza desde cero y aprende a destiempo, cuando el problema ya ha 
 
 ## Confianza
 
-**Media.** La coincidencia entre perfiles es clara en la investigación propia, pero todavía no tenemos literatura verificada que la respalde.
+**Alta** desde el 2026-12-04 (antes, media). La coincidencia entre perfiles es clara en la investigación propia, y la literatura describe lo mismo: familias solas tras el diagnóstico, que buscan la información por su cuenta y aprenden de otras familias (EV-44 a EV-47 y EV-50). La mayoría de esos estudios son cualitativos y de otros países. Decisión de la PM.
 
 ## Fuentes
 
@@ -52,5 +54,7 @@ Cada familia empieza desde cero y aprende a destiempo, cuando el problema ya ha 
 - Martinović, I. y Stričević, I. (2016). Information needs and behaviour of parents of children with autism spectrum disorders. *Information Research*, 21(4), isic1609. https://informationr.net/ir/21-4/isic/isic1609.html
 - Milosevic, S. et al. (2022). Understanding the support experiences of families of children with autism and sensory processing difficulties: A qualitative study. *Health Expectations*. https://doi.org/10.1111/hex.13465
 - Mukherjee, S. y Beresford, B. (2025). "Adolescence kicked in … and you need help again". *Autism*. https://doi.org/10.1177/13623613251351040
+- Fernández Cerero, J., Montenegro Rueda, M. y López Meneses, E. (2024). The Impact of Parental Involvement on the Educational Development of Students with Autism Spectrum Disorder. *Children*, 11(9), 1062. https://doi.org/10.3390/children11091062
+- Merino Martínez, M., Virtus-Palacios, D. y Cuesta Gómez, J. L. (2026). Beyond Parent Training: Perceived Needs and Gaps in Family-Mediated Early Intervention for Autistic Toddlers in Spain. *Journal of Autism and Developmental Disorders*. https://doi.org/10.1007/s10803-026-07613-9
 - Conrad, C. E. et al. (2021). Parent-Mediated Interventions for Children and Adolescents With Autism Spectrum Disorders: A Systematic Review and Meta-Analysis. *Frontiers in Psychiatry*, 12, 773604. https://doi.org/10.3389/fpsyt.2021.773604
 - Investigación cualitativa propia (12 participantes) y observación de campo (U01).

@@ -30,6 +30,7 @@ Lo hacen sin formación específica, sin distancia emocional y con agotamiento a
 - **Dato.** En una cohorte de 3.354 personas cuidadoras en Países Bajos, quienes cuidan de personas autistas tenían más estrés y más ansiedad y depresión que quienes cuidan de personas con otras condiciones crónicas (Warreman et al., 2023; EV-18).
 - **Dato.** En mayo de 2026, Grupo Anaya y Plena Inclusión Madrid presentaron libros de texto en lectura fácil para 3.º y 5.º de Primaria. Según la nota de prensa, es la primera adaptación curricular de una editorial a la accesibilidad cognitiva (EV-20).
 - **Dato.** En octubre de 2023, una resolución de la Comunidad de Madrid permitió subir de cinco a siete plazas las aulas de apoyo para alumnado autista, en algunos supuestos y sin añadir profesionales. La denunciaron familias, profesionales y asociaciones, y en junio de 2024 se dejó sin efecto (El Salto, 2023 y 2024; EV-19).
+- **Dato.** En un estudio con 42 familias de estudiantes autistas de Secundaria de Sevilla, el 85,7 % se implica en los deberes cuando hay tareas en casa, y ayudan más las familias con estudios superiores. Es una muestra pequeña y de conveniencia (Fernández Cerero et al., 2024; EV-49).
 - **Inferencia.** Que los recursos no crecen al ritmo de la demanda se deduce de comparar el crecimiento del alumnado con lo que describen familias y docentes. El caso de Madrid muestra esa tensión: se intentó atender a más estudiantes con el mismo personal, y la medida se retiró después de las protestas. Es un caso concreto, no una tendencia medida en toda España.
 
 ## Implicación para producto
@@ -55,4 +56,5 @@ Lo hacen sin formación específica, sin distancia emocional y con agotamiento a
 - El Salto (8 de noviembre de 2023). Ayuso aumenta la ratio en las aulas de apoyo para el alumnado con autismo. https://www.elsaltodiario.com/educacion-publica/ayuso-aumenta-ratio-aulas-apoyo-alumnado-autismo
 - El Salto (20 de junio de 2024). La Comunidad de Madrid anuncia que derogará la resolución que aumenta la ratio en las aulas TEA. https://www.elsaltodiario.com/educacion-publica/comunidad-madrid-anuncia-derogara-resolucion-aumentaba-ratio-aulas-tea
 - Plena Inclusión Madrid y Grupo Anaya. Nota de prensa, 12 de mayo de 2026. https://plenainclusionmadrid.org/wp-content/uploads/2026/05/260512_NP_LIBROS-TEXTO-LF.pdf
+- Fernández Cerero, J., Montenegro Rueda, M. y López Meneses, E. (2024). The Impact of Parental Involvement on the Educational Development of Students with Autism Spectrum Disorder. *Children*, 11(9), 1062. https://doi.org/10.3390/children11091062
 - Investigación cualitativa propia (12 participantes).
