@@ -24,14 +24,14 @@ Revisión sistemática de 12 estudios (656 participantes de 4 a 70 años) y meta
 
 ## Límites
 
-- Pocos estudios, varios con problemas de calidad, y todos se incluyeron igualmente.
+- Pocos estudios, varios con problemas de calidad, y aun así se incluyeron todos.
 - Todos los estudios son transversales: muestran una relación, no que la incertidumbre cause la ansiedad.
 - Las medidas son cuestionarios no validados para personas autistas.
 - Sobre todo chicos, de países occidentales de habla inglesa. No permite conclusiones sobre personas adultas.
 
 ## Implicación para HEROES
 
-**Inferencia:** si reducir la incertidumbre reduce la ansiedad, anticipar qué va a pasar (qué toca hoy, cuánto dura, cuándo termina) debería facilitar empezar (INS-12). El estudio no lo prueba: muestra la relación, no el efecto de anticipar.
+**Inferencia:** si reducir la incertidumbre reduce la ansiedad, anticipar qué va a pasar (qué toca hoy, cuánto dura, cuándo termina) debería hacer más fácil empezar (INS-12). El estudio no lo prueba: muestra la relación, no el efecto de anticipar.
 
 ## Fiabilidad
 

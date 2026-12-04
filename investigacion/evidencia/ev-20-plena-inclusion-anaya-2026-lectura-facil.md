@@ -20,7 +20,7 @@ Nota de prensa que presenta materiales de Lengua, Matemáticas y Conocimiento de
 
 ## Qué demuestra
 
-- Los libros siguen la metodología de lectura fácil (normas de redacción, diseño, maquetación y validación) para garantizar la accesibilidad cognitiva.
+- Los libros siguen la metodología de lectura fácil (normas de redacción, diseño, maquetación y validación), pensada para que el texto se entienda.
 - Los revisaron y validaron personas con discapacidad intelectual formadas en accesibilidad cognitiva y personal técnico de Plena Inclusión Madrid.
 - La nota dice que Grupo Anaya es "el primer grupo editorial que acomete una adaptación curricular de sus materiales educativos a la accesibilidad cognitiva".
 

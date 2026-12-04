@@ -32,7 +32,7 @@ Revisión sistemática y metaanálisis de 30 ensayos controlados aleatorizados c
 
 ## Implicación para HEROES
 
-**Inferencia:** cuando las familias saben qué hacer y cómo, algunas cosas mejoran, sobre todo la conducta. La evidencia es de la infancia temprana y no de lo académico. HEROES no convierte a las familias en terapeutas: les quita carga y les da lo que funciona.
+**Inferencia:** cuando las familias saben qué hacer y cómo, algunas cosas mejoran, sobre todo la conducta. La evidencia es de la infancia temprana y no de lo académico. Por eso HEROES no pide a las familias que hagan de terapeutas: busca quitarles carga.
 
 ## Fiabilidad
 

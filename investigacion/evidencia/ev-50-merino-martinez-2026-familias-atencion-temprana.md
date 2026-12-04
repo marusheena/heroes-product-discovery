@@ -38,7 +38,7 @@ Identifica cinco temas: validar el diagnóstico y orientar al principio; partici
 
 ## Implicación para HEROES
 
-**Inferencia:** en España, ahora, las familias siguen sin saber por dónde tirar después del diagnóstico, coordinan ellas lo que los servicios no coordinan y aprenden de otras familias. Es el INS-06 en otra etapa. Lo que piden (orientación clara y contacto con quien ya ha pasado por lo mismo) es lo que HEROES puede devolver.
+**Inferencia:** en España, ahora, las familias siguen sin saber por dónde tirar después del diagnóstico, coordinan ellas lo que los servicios no coordinan y aprenden de otras familias. Coincide con el INS-06, en otra etapa. Lo que piden (orientación clara y contacto con quien ya ha pasado por lo mismo) es lo que HEROES puede devolver.
 
 ## Fiabilidad
 
