@@ -39,9 +39,9 @@ Todo se organiza en tres escalones, y cada uno se apoya en el anterior:
 
 Un ejemplo con el lenguaje figurado:
 
-1. **Evidencia:** un metaanálisis encuentra que a las personas autistas les cuesta más comprender el lenguaje figurado (Kalandadze et al., 2018).
-2. **Insight (INS-02):** el problema no es solo empezar una tarea, también acceder al contenido. Una expresión como "se va al garete" puede bloquear un ejercicio de Matemáticas aunque la operación sea fácil.
-3. **Regla (R-07):** el enunciado se reescribe en lenguaje literal, sin metáforas, modismos ni dobles sentidos.
+1. **Evidencia (EV-04):** un estudio con 243 personas autistas comparó textos originales con textos simplificados por la herramienta Open Book, que, entre otras cosas, explica las metáforas y las frases hechas. Con los textos simplificados respondieron bien más preguntas de comprensión (Cerga-Pashoja et al., 2019).
+2. **Insight (INS-02):** el problema no es solo empezar una tarea, también acceder al contenido. Cambiar la forma del texto, sin cambiar lo que dice, ayuda a entenderlo.
+3. **Regla (R-07):** las instrucciones del enunciado se escriben en lenguaje literal, sin metáforas, frases hechas ni dobles sentidos.
 
 Además:
 

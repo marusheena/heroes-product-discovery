@@ -86,7 +86,7 @@ Poco texto antes del verbo principal: "Escribe dos razones…", no "Teniendo en 
 Sin metáforas, modismos, ironía ni dobles sentidos en las instrucciones. Si el enunciado original los trae porque forman parte del ejercicio (por ejemplo, analizar una metáfora), se mantienen y se explica qué hay que hacer con ellos.
 
 - **Por qué:** el índice de metáforas fue uno de los predictores más fuertes de dificultad. Un meta-análisis de 41 estudios encontró peor comprensión del lenguaje figurado en personas autistas (g = −0,57), aunque la diferencia desaparece al comparar con personas de igual nivel de lenguaje. Es decir, depende sobre todo del nivel lingüístico de cada persona.
-- **Fuentes:** Yaneva y Evans (2015). Kalandadze et al. (2018). W3C, patrón "Use Literal Language". Open Book explica modismos y metáforas (Barbu et al., 2013). Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
+- **Fuentes:** Yaneva y Evans (2015). Kalandadze et al. (2018). W3C, patrón "Use Literal Language". Open Book explica modismos y metáforas (Barbu et al., 2013). INS-02: los textos simplificados con Open Book se entienden mejor (Cerga-Pashoja et al., 2019; EV-04). Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
 - **Confianza:** alta. Coinciden la literatura y la observación de campo.
 - **Cómo se comprueba:** revisión con LLM como juez: ¿las instrucciones contienen alguna expresión que no signifique literalmente lo que dice?
 
