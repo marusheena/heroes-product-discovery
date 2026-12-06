@@ -34,7 +34,7 @@ Un mensaje en la plataforma del centro que diga "como os dije hoy en clase" es i
 - Recuperar recuerdos propios depende de la función ejecutiva: en niñas, niños y adolescentes autistas de 8 a 17 años, el rendimiento se relacionó con la flexibilidad y la fluidez verbal (Goddard et al., 2014; EV-12).
 - Personas adultas autistas recordaron menos acontecimientos concretos de su propio pasado que el grupo de comparación (Lind y Bowler, 2010; EV-16). Mide recuerdos personales en personas adultas, no lo explicado en clase.
 - **Hipótesis, sin estudio directo: modo ahorro de energía.** Después de un día de mucha carga, el estudiante ahorra energía: se retira, habla menos, y recordar y contar quedan para más tarde. No es borrar, es dejarlo para luego. Hay estudios sobre las piezas, pero ninguno que las una con lo que se cuenta en casa: el camuflaje deja a las alumnas autistas agotadas al llegar a casa (Halsall, Clarke y Crane, 2021; EV-13), y en un shutdown hablar puede no ser posible (Phung et al., 2021; EV-14).
-- *Antes este insight decía que el reset podía ser un mecanismo de autoprotección. Un informe de investigación del 2026-12-03 no encontró ningún estudio que plantee el olvido como protección. Se sustituye por la hipótesis del ahorro de energía, que encaja mejor con la evidencia (`investigacion/evidencia/informes/2026-12-03-por-que-no-cuenta-en-casa.md`).*
+- *Antes este insight decía que el reset podía ser un mecanismo de autoprotección. Un informe de investigación del 2026-12-03 no encontró ningún estudio que plantee el olvido como protección. Se sustituye por la hipótesis del ahorro de energía, que encaja mejor con la evidencia (`investigacion/02-evidencia/informes/2026-12-03-por-que-no-cuenta-en-casa.md`).*
 
 ## Implicación para producto
 

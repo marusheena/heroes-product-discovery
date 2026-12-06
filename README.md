@@ -14,9 +14,9 @@ Este repositorio publica el discovery de HEROES: la investigación con la que se
 
 | Carpeta | Qué contiene |
 |---|---|
-| `investigacion/insights/` | 15 insights: patrones que se repiten en el aprendizaje del alumnado autista, cada uno con lo observado, lo que dice la investigación, su implicación para el producto y su nivel de confianza. |
-| `investigacion/evidencia/` | Una ficha por estudio o fuente externa: qué demuestra, sus límites, cómo se usa en HEROES y su fiabilidad. |
-| `investigacion/evidencia/informes/` | Informes de investigación que sirven de mapa de fuentes. No son evidencia por sí mismos. |
+| `investigacion/01-insights/` | 15 insights: patrones que se repiten en el aprendizaje del alumnado autista, cada uno con lo observado, lo que dice la investigación, su implicación para el producto y su nivel de confianza. |
+| `investigacion/02-evidencia/` | Una ficha por estudio o fuente externa: qué demuestra, sus límites, cómo se usa en HEROES y su fiabilidad. |
+| `investigacion/02-evidencia/informes/` | Informes de investigación que sirven de mapa de fuentes. No son evidencia por sí mismos. |
 | `principios/adaptacion-de-enunciados.md` | 21 reglas para adaptar el enunciado de una tarea o un ejercicio a un formato claro y literal, sin bajar el nivel. Cada regla dice qué hacer, por qué, en qué se apoya, con qué confianza y cómo se comprueba. Las puede usar ya el profesorado o una familia, sin esperar a HEROES. |
 
 ### Cómo se trabaja

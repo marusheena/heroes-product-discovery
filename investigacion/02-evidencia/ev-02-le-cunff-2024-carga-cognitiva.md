@@ -38,7 +38,7 @@ En la introducción (apartado 1, tercer párrafo), citando otros estudios:
 
 ## Implicación para HEROES
 
-**Inferencia:** respalda que la carga cognitiva es un tema compartido por varios perfiles neurodivergentes, no solo el autismo. Es la base de la hipótesis de que HEROES puede servir también a alumnado con TDAH o dislexia (ver `investigacion/insights/README.md`).
+**Inferencia:** respalda que la carga cognitiva es un tema compartido por varios perfiles neurodivergentes, no solo el autismo. Es la base de la hipótesis de que HEROES puede servir también a alumnado con TDAH o dislexia (ver `investigacion/01-insights/README.md`).
 
 ## Fiabilidad
 

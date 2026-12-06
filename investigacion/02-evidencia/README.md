@@ -8,7 +8,7 @@ responsable: Maruxa Moreira (PM)
 
 Una ficha por fuente externa: estudios, revisiones, guías y datos institucionales que respaldan los insights, las ideas y los PRD. Cada ficha separa lo que dice la fuente (dato) de cómo lo usamos en HEROES (inferencia) y declara su fiabilidad.
 
-La investigación propia (familias, aula TEA, docentes y la observación de campo de U01) no va aquí: está en `investigacion/insights/`.
+La investigación propia (familias, aula TEA, docentes y la observación de campo de U01) no va aquí: está en `investigacion/01-insights/`.
 
 Las fichas se añaden por tandas. Todas las fuentes que citan los insights tienen ficha.
 

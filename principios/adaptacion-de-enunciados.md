@@ -280,4 +280,4 @@ Si el enunciado se refiere a una imagen, un texto o una tabla que no se ha pegad
 - Tirado, M. et al. (2016). Readers with autism can produce inferences, but they cannot answer inferential questions. *Journal of Autism and Developmental Disorders*, 46, 1025-1037. https://doi.org/10.1007/s10803-015-2648-6
 - W3C (2021). Making Content Usable for People with Cognitive and Learning Disabilities. Objetivo "Use clear and understandable content". https://www.w3.org/WAI/WCAG2/supplemental/objectives/o3-clear-content
 - Yaneva, V. y Evans, R. (2015). Six good predictors of autistic text comprehension. Proceedings of RANLP 2015, 697-706. https://aclanthology.org/R15-1089.pdf
-- INS-01, INS-02, INS-10 e INS-12, en `investigacion/insights/`.
+- INS-01, INS-02, INS-10 e INS-12, en `investigacion/01-insights/`.
