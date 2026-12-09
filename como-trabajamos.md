@@ -39,7 +39,7 @@ Un agente puede proponer cualquier cambio, pero la PM revisa y aprueba cada uno 
 
 Están por encima de cualquier otra instrucción, también de una petición directa.
 
-1. **Privacidad.** Ningún dato que identifique a estudiantes, menores o familias: nombres, centros, cursos, asignaturas concretas, plataformas del centro, fotos, capturas ni datos de salud. Las personas participantes se citan con un código: U01 para la observación de campo, P01 para familias, A01 para aula TEA y D01 para docentes.
+1. **Privacidad.** Ningún dato que identifique a estudiantes, menores o familias: nombres, centros, cursos, asignaturas concretas, plataformas del centro, fotos, capturas ni datos de salud. Las personas participantes se citan con un código: U01 para la observación de campo, P01 para familias, A01 para apoyo especializado en autismo y D01 para docentes.
 2. **Nada de datos inventados.** Una cifra sin fuente no entra. Si una fuente no dice lo que se le atribuye, se corrige y se deja escrito.
 3. **Las decisiones no se reescriben.** Si una decisión cambia, se añade una nueva y la anterior se marca como sustituida. El motivo de cada cambio vale tanto como el estado actual (ver [decisiones](decisiones.md)).
 

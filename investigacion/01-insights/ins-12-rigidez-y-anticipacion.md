@@ -20,7 +20,7 @@ Esta rigidez se suele leer como cabezonería o falta de voluntad, y lleva a choq
 ## Qué hemos observado
 
 - **Observación de campo (U01), en todas las etapas.** La falta de flexibilidad ha sido una de las barreras con las que más se choca al acompañar el estudio. Los cambios sin avisar bloquean, y anticipar lo que va a pasar ayuda a empezar.
-- **Aula TEA.** Las profesionales anticipan la estructura de cada sesión y avisan antes de cualquier cambio de actividad. El estudiante sabe en todo momento qué viene después.
+- **Apoyo especializado.** Las profesionales anticipan la estructura de cada sesión y avisan antes de cualquier cambio de actividad. El estudiante sabe en todo momento qué viene después.
 - **Familias.** En casa la anticipación se aplica mucho menos: la tarea se comunica cuando llega el momento de hacerla, sin estructura previa.
 
 ## Qué dice la investigación
@@ -28,7 +28,7 @@ Esta rigidez se suele leer como cabezonería o falta de voluntad, y lleva a choq
 - Un meta-análisis de 59 estudios, con 2.122 personas autistas sin discapacidad intelectual y 2.036 neurotípicas de 4 a 85 años, encontró más dificultad en flexibilidad cognitiva en el grupo autista, con un efecto de pequeño a moderado. El efecto más marcado aparece en los errores de perseveración, es decir, seguir aplicando una regla cuando ya ha cambiado (Lage et al., 2024; EV-29).
 - Un meta-análisis de 10 estudios, con 562 participantes de 4 a 24 años, encontró una relación fuerte entre la intolerancia a la incertidumbre y la ansiedad en personas autistas (r = 0,62). Los estudios son transversales: muestran la relación, no que una cause la otra (Jenkinson et al., 2020; EV-30).
 - Las personas adultas autistas declaran más dificultad para tomar decisiones y más tendencia a evitarlas, con bloqueo, ansiedad y agotamiento (Luke et al., 2012; EV-54). Es un estudio pequeño con personas adultas. Que reducir las decisiones abiertas ayude al estudiante es una inferencia nuestra.
-- **Inferencia.** Si la incertidumbre alimenta la ansiedad, reducir la incertidumbre con anticipación debería reducir la ansiedad y facilitar el inicio. Es coherente con lo que hace el aula TEA, pero no lo hemos medido.
+- **Inferencia.** Si la incertidumbre alimenta la ansiedad, reducir la incertidumbre con anticipación debería reducir la ansiedad y facilitar el inicio. Es coherente con lo que hace el apoyo especializado, pero no lo hemos medido.
 
 ## Implicación para producto
 
@@ -55,7 +55,7 @@ Esta rigidez se suele leer como cabezonería o falta de voluntad, y lleva a choq
 
 ## Confianza
 
-**Alta.** Coinciden la observación de campo, la práctica del aula TEA y dos meta-análisis.
+**Alta.** Coinciden la observación de campo, la práctica del apoyo especializado y dos meta-análisis.
 
 ## Fuentes
 

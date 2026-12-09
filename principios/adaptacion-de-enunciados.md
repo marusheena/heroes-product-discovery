@@ -36,7 +36,7 @@ Los verbos abiertos ("justifica", "analiza", "valora", "comenta") se convierten 
 
 No se escribe "al menos": en la práctica el estudiante hace el número que se le pide, así que ese número es el nivel que se exige.
 
-Si no hay nada que contar (ni en el enunciado ni en los apuntes), en lugar de un número se da una estructura con partes con nombre. El estudiante termina cuando ha escrito todas las partes. "Escribe una redacción sobre tu verano" pasa a "Escribe tres frases: dónde estuviste, qué hiciste y qué es lo que más te gustó". Las preguntas concretas funcionan mejor que las generales (IDEA-04). Esta parte es una decisión de diseño provisional, pendiente de validar con el aula TEA y en el piloto.
+Si no hay nada que contar (ni en el enunciado ni en los apuntes), en lugar de un número se da una estructura con partes con nombre. El estudiante termina cuando ha escrito todas las partes. "Escribe una redacción sobre tu verano" pasa a "Escribe tres frases: dónde estuviste, qué hiciste y qué es lo que más te gustó". Las preguntas concretas funcionan mejor que las generales (IDEA-04). Esta parte es una decisión de diseño provisional, pendiente de validar con el apoyo especializado y en el piloto.
 
 - **Por qué:** sin una acción concreta, el estudiante no sabe por dónde empezar. Las familias convierten las preguntas de desarrollo en un número fijo de puntos ("causas: 5, consecuencias: 4"). Hay estudios que apuntan a que responder preguntas que piden inferir cuesta más que inferir mientras se lee (ver R-03).
 - **Fuentes:** INS-10 (observación de campo durante toda la trayectoria escolar y respuesta del profesorado a enunciados reformulados). INS-02 (familias).
@@ -58,7 +58,7 @@ Las preguntas sobre intenciones, emociones u opiniones ("¿qué opinas?", "¿por
 
 - **Por qué:** un meta-análisis de 36 estudios encontró que las personas autistas comprenden peor los textos con mucho contenido social que los que tienen poco.
 - **Fuentes:** Brown et al. (2013). Tirado et al. (2016), preguntas sobre emociones. Análisis propio de libros de texto.
-- **Confianza:** media. La evidencia es sobre comprensión de textos, no sobre enunciados. Cuando el enunciado no da la estructura, no hay material del que sacar el número de razones, así que se piden dos. Es un punto de partida, pendiente de validar con profesionales de aula TEA y pedagogía terapéutica y de ajustar con lo que se mida en el piloto.
+- **Confianza:** media. La evidencia es sobre comprensión de textos, no sobre enunciados. Cuando el enunciado no da la estructura, no hay material del que sacar el número de razones, así que se piden dos. Es un punto de partida, pendiente de validar con profesionales de apoyo especializado en autismo y pedagogía terapéutica y de ajustar con lo que se mida en el piloto.
 - **Cómo se comprueba:** si el enunciado pide opinión o interpretación, el paso da la estructura de la respuesta: "una frase con tu opinión y dos razones", si el enunciado no dice otra cosa. Si el enunciado da la estructura (por ejemplo, "argumenta con dos ejemplos"), el paso sigue la del enunciado, igual que con los números en R-02.
 
 ---
@@ -143,8 +143,8 @@ Todos los pasos tienen las mismas partes y en el mismo orden: instrucción, fras
 
 En cada instrucción se marca lo que hay que entregar (por ejemplo, en negrita: "**dos razones**"). La negrita va solo en la instrucción, no en la frase para empezar ni en la pista: si todo lleva negrita, nada destaca. El modelo la marca con dos asteriscos a cada lado y la pantalla la convierte en negrita.
 
-- **Por qué:** las profesionales de aula TEA marcan en negrita lo que se pregunta.
-- **Fuentes:** INS-02 e INS-10 (aula TEA). Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
+- **Por qué:** las profesionales de apoyo especializado en autismo marcan en negrita lo que se pregunta.
+- **Fuentes:** INS-02 e INS-10 (apoyo especializado). Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
 - **Confianza:** alta. Coinciden la literatura y la observación de campo.
 - **Cómo se comprueba:** cada instrucción tiene marcado el elemento que se entrega.
 
@@ -194,7 +194,7 @@ Un elemento por línea, en lista, y sin pronombres: "Las dos bolsas se meten en 
 
 La lista solo se escribe cuando los datos están mezclados en un texto largo. Si el enunciado es corto y los datos ya se ven en él (por ejemplo, "Calcula el área de un rectángulo de 8 cm de largo y 5 cm de ancho"), la lista también va vacía y la pantalla no enseña el bloque, ni siquiera el título. Un título sin nada debajo puede hacer pensar que algo ha fallado, y repetir lo que ya está claro es añadir texto (INS-01, R-20). Decisión de la PM, 2026-12-01.
 
-El nombre del bloque es provisional: es más literal que "Lo que te da", que puede entenderse como entregar algo físico. Se valida con el aula TEA y en el piloto.
+El nombre del bloque es provisional: es más literal que "Lo que te da", que puede entenderse como entregar algo físico. Se valida con el apoyo especializado y en el piloto.
 
 - **Por qué:** la instrucción basada en esquemas (identificar el tipo de problema y organizar sus datos) y los organizadores gráficos son prácticas con evidencia para enseñar problemas verbales de matemáticas a alumnado autista. En la observación de campo, decir "tienes estos datos y necesito saber esto" basta para que el estudiante lo resuelva.
 - **Fuentes:** Root et al. (2021). Observación de campo (U01).
@@ -207,7 +207,7 @@ Expresiones como "se detiene por completo" o "la duodécima parte de un minuto" 
 
 - **Por qué:** sin bajar el nivel. El estudiante sabe dónde está cada dato, y la conversión sigue siendo suya.
 - **Fuentes:** principio de adaptar sin recortar (INS-10). R-15 (pista sin respuesta).
-- **Confianza:** media. Decisión de diseño, pendiente de validar con profesionales de aula TEA y pedagogía terapéutica.
+- **Confianza:** media. Decisión de diseño, pendiente de validar con profesionales de apoyo especializado en autismo y pedagogía terapéutica.
 - **Cómo se comprueba:** revisión con LLM como juez: ¿el adaptado da algún resultado numérico que el estudiante debería calcular? Debe ser que no.
 
 ### R-18. Los datos que no hacen falta no se borran
@@ -216,7 +216,7 @@ Si el enunciado trae datos que no hacen falta (la altura de una caja, la tempera
 
 - **Por qué:** distinguir los datos útiles puede ser parte de lo que se evalúa, y borrar sería recortar. Avisar evita el bloqueo de no saber qué fórmula usar.
 - **Fuentes:** principio de adaptar sin recortar (INS-10).
-- **Confianza:** media. Decisión de diseño, pendiente de validar con profesionales de aula TEA y pedagogía terapéutica.
+- **Confianza:** media. Decisión de diseño, pendiente de validar con profesionales de apoyo especializado en autismo y pedagogía terapéutica.
 - **Cómo se comprueba:** ningún dato del original desaparece; si hay datos sobrantes, la pista lo indica sin decir cuáles son.
 
 ---
@@ -258,13 +258,13 @@ Si el enunciado se refiere a una imagen, un texto o una tabla que no se ha pegad
 
 ## Lo que todavía no sabemos
 
-- **Estructura con partes con nombre (R-02) y nombre del bloque "Lo que dice el enunciado" (R-16).** Son decisiones provisionales. Se validan con el aula TEA y en el piloto.
-- **Dibujar como acción (R-19).** En la observación de campo (U01), lo que bloquea no es dibujar sino que se exija un dibujo exacto. Falta contrastarlo con la literatura y con el aula TEA.
-- **Número de razones en las preguntas de opinión (R-04).** Se piden dos como punto de partida. Hay que preguntar a profesionales de aula TEA y pedagogía terapéutica si es lo adecuado, y comprobar en el piloto si se queda corto o pide demasiado.
-- **Reglas pendientes de validar (R-17 y R-18).** Hay que comprobar dos cosas. Primero, en los criterios de evaluación del currículo oficial de cada etapa: ¿interpretar los datos escondidos en palabras o distinguir los datos que sobran forma parte de lo que se evalúa? Después, con profesionales de aula TEA y pedagogía terapéutica: ¿señalar esos datos con una pista ayuda sin bajar el nivel? Hasta entonces, las dos reglas mantienen confianza media.
+- **Estructura con partes con nombre (R-02) y nombre del bloque "Lo que dice el enunciado" (R-16).** Son decisiones provisionales. Se validan con el apoyo especializado y en el piloto.
+- **Dibujar como acción (R-19).** En la observación de campo (U01), lo que bloquea no es dibujar sino que se exija un dibujo exacto. Falta contrastarlo con la literatura y con el apoyo especializado.
+- **Número de razones en las preguntas de opinión (R-04).** Se piden dos como punto de partida. Hay que preguntar a profesionales de apoyo especializado en autismo y pedagogía terapéutica si es lo adecuado, y comprobar en el piloto si se queda corto o pide demasiado.
+- **Reglas pendientes de validar (R-17 y R-18).** Hay que comprobar dos cosas. Primero, en los criterios de evaluación del currículo oficial de cada etapa: ¿interpretar los datos escondidos en palabras o distinguir los datos que sobran forma parte de lo que se evalúa? Después, con profesionales de apoyo especializado en autismo y pedagogía terapéutica: ¿señalar esos datos con una pista ayuda sin bajar el nivel? Hasta entonces, las dos reglas mantienen confianza media.
 - **Lectura fácil (UNE 153101 EX).** No hemos podido consultar el texto de la norma, que es de pago. Hay que revisarla antes de cerrar las reglas del lenguaje.
 - **Ejemplos resueltos.** No hemos encontrado evidencia específica en alumnado autista. La síntesis de Root et al. (2021) no los recoge. Ver la tarea de investigación pendiente.
-- **Edad.** Casi toda la evidencia científica del lenguaje (R-05 a R-09) viene de personas adultas. En Primaria y ESO hay evidencia propia de que adaptar funciona: en Primaria, el orientador, parte del profesorado y la familia adaptaban los enunciados de U01 y los entendía, y las profesionales de aula TEA adaptan los exámenes. Funcionan el vocabulario concreto, el lenguaje literal, las frases cortas, las negritas, los ejemplos y los enunciados directos. Lo que falta es saber si los umbrales concretos (por ejemplo, 15 palabras por frase) son los adecuados a cada edad.
+- **Edad.** Casi toda la evidencia científica del lenguaje (R-05 a R-09) viene de personas adultas. En Primaria y ESO hay evidencia propia de que adaptar funciona: en Primaria, el orientador, parte del profesorado y la familia adaptaban los enunciados de U01 y los entendía, y las profesionales de apoyo especializado en autismo adaptan los exámenes. Funcionan el vocabulario concreto, el lenguaje literal, las frases cortas, las negritas, los ejemplos y los enunciados directos. Lo que falta es saber si los umbrales concretos (por ejemplo, 15 palabras por frase) son los adecuados a cada edad.
 - **Perfil.** Kalandadze et al. (2018) indica que la dificultad depende del nivel de lenguaje de cada persona. Puede que HEROES tenga que ajustar las reglas del lenguaje a cada estudiante.
 - **TDAH y dislexia.** Estas reglas salen de investigación con personas autistas. Que sirvan igual a otros perfiles es una hipótesis.
 

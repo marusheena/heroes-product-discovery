@@ -22,7 +22,7 @@ Lo hacen sin formación específica, sin distancia emocional y con agotamiento a
 - **Familias.** En todos los casos la familia carga con el peso del estudio en casa; en dos hay también apoyo profesional externo. Frases literales: "Tutelamos todo el proceso", "Me requiere mucho cansancio mental y agotamiento".
 - **Observación de campo (U01).** Durante años hizo falta apoyo profesional externo, con su coste y sus desplazamientos, que las becas no cubren. Aun así no llegaba: habría hecho falta a diario.
 - **Profesorado.** Señala aulas con varios estudiantes que necesitan atención individual y la falta de formación específica en neurodivergencias.
-- **Aula TEA.** Su trabajo tiene impacto, pero termina cuando el estudiante sale del centro.
+- **Apoyo especializado.** Su trabajo tiene impacto, pero termina cuando el estudiante sale del centro.
 
 ## Qué dice la investigación
 
@@ -35,7 +35,7 @@ Lo hacen sin formación específica, sin distancia emocional y con agotamiento a
 
 ## Implicación para producto
 
-- HEROES no compite con un sistema de apoyo que funcione: complementa al aula TEA en el espacio al que esta no llega, la casa.
+- HEROES no compite con un sistema de apoyo que funcione: complementa al apoyo especializado en el espacio al que esta no llega, la casa.
 - La familia es usuaria secundaria. Su beneficio principal es recuperar tiempo y dejar de ser el sistema de apoyo del estudio.
 - Una métrica candidata de impacto es la reducción de la carga de las familias, junto al progreso del estudiante. Incluye el agotamiento físico y mental acumulado, no solo las horas. Hay que buscar una escala validada de agotamiento parental para medirlo.
 

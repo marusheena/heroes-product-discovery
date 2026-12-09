@@ -21,7 +21,7 @@ Si solo se ayuda a empezar, el estudiante empieza y vuelve a bloquearse en cuant
 
 - **Observación de campo (U01).** Durante años, el material de varias asignaturas de humanidades ha sido inaccesible sin una traducción previa, por el formato y no por falta de capacidad.
 - **Familias.** Hacen de forma artesanal lo que en diseño de aprendizaje se llama andamiaje de contenido: reducir un tema de 20 folios a su esencia, convertir preguntas de desarrollo en un número fijo de puntos ("causas: 5, consecuencias: 4"), reescribir párrafos de 8 líneas en 2.
-- **Aula TEA.** Las profesionales adaptan materiales y exámenes: preguntas más comprensibles, más espacio para responder, fuente grande y legible, negritas en lo que se pregunta.
+- **Apoyo especializado.** Las profesionales adaptan materiales y exámenes: preguntas más comprensibles, más espacio para responder, fuente grande y legible, negritas en lo que se pregunta.
 
 ## Qué dice la investigación
 
@@ -55,7 +55,7 @@ Nota sobre los apoyos visuales: muchas veces se interpretan como llenar el mater
 
 ## Confianza
 
-**Alta.** Coinciden la observación de campo, las familias, el aula TEA y un estudio multinacional.
+**Alta.** Coinciden la observación de campo, las familias, el apoyo especializado y un estudio multinacional.
 
 ## Fuentes
 

@@ -26,7 +26,7 @@ Si todo se estudia la víspera, el estudio es masivo, cansa más y se recuerda p
   - "En exámenes sobre todo no se organiza para empezar con antelación."
   - "Recordar fechas límite para cosas que llevan tiempo [...] suele ser muy caótico."
   - "Hay que ayudarle a gestionar el tiempo y la importancia de cada tarea para organizar unas antes y otras después." Esta familia tiene en la cocina cuadros con las fechas, las tareas, las entregas y los exámenes.
-- **Aula TEA.** Una profesional cuenta que parte de su apoyo en clase es indicarle al estudiante que apunte en la agenda las fechas de examen, las entregas y la tarea para casa.
+- **Apoyo especializado.** Una profesional cuenta que parte de su apoyo en clase es indicarle al estudiante que apunte en la agenda las fechas de examen, las entregas y la tarea para casa.
 - **Docentes.** No aparece en sus respuestas.
 
 ## Qué dice la investigación
@@ -63,7 +63,7 @@ Es la base del planificador de evaluación.
 
 ## Confianza
 
-**Alta.** Coinciden la investigación propia (U01, tres familias y el aula TEA) y la literatura que respalda la base: la dificultad con lo que depende de un momento concreto y con imaginar el futuro en concreto. El límite es que ningún estudio mide cómo reparte el estudio el alumnado autista antes de un examen.
+**Alta.** Coinciden la investigación propia (U01, tres familias y el apoyo especializado) y la literatura que respalda la base: la dificultad con lo que depende de un momento concreto y con imaginar el futuro en concreto. El límite es que ningún estudio mide cómo reparte el estudio el alumnado autista antes de un examen.
 
 ## Fuentes
 
@@ -72,4 +72,4 @@ Es la base del planificador de evaluación.
 - Casassus, M., Poliakoff, E., Gowen, E., Poole, D. y Jones, L. A. (2019). Time perception and autistic spectrum condition: A systematic review. *Autism Research*, 12, 1440-1462. https://doi.org/10.1002/aur.2170
 - Lind, S. E. y Bowler, D. M. (2010). Episodic memory and episodic future thinking in adults with autism. *Journal of Abnormal Psychology*, 119(4), 896-905. https://doi.org/10.1037/a0020631
 - Dunlosky, J. et al. (2013). Improving Students' Learning With Effective Learning Techniques. *Psychological Science in the Public Interest*, 14(1), 4-58.
-- Investigación cualitativa propia (formulario a familias y aula TEA, abril y mayo de 2026) y observación de campo (U01).
+- Investigación cualitativa propia (formulario a familias y apoyo especializado, abril y mayo de 2026) y observación de campo (U01).

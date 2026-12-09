@@ -21,7 +21,7 @@ Un mensaje en la plataforma del centro que diga "como os dije hoy en clase" es i
 
 - **Observación de campo (U01).** El estudiante sale de clase y al llegar a casa no recuerda qué tareas tenía ni qué se explicó.
 - **Familias.** Varias describen el mismo patrón sin conocerse entre sí. Una parte de su trabajo diario es escribir al tutor o revisar la plataforma para saber qué hay para mañana.
-- **Aula TEA.** Su trabajo no viaja a casa. Las profesionales lo señalan como el límite de lo que pueden cubrir.
+- **Apoyo especializado.** Su trabajo no viaja a casa. Las profesionales lo señalan como el límite de lo que pueden cubrir.
 
 ## Qué dice la investigación
 
@@ -62,7 +62,7 @@ Un mensaje en la plataforma del centro que diga "como os dije hoy en clase" es i
 
 ## Confianza
 
-**Alta** desde el 2026-12-03 (antes, media). El patrón aparece en tres fuentes propias independientes (U01, varias familias y el aula TEA), y la parte de tareas y fechas tiene respaldo de un metaanálisis sobre memoria prospectiva (EV-07). Lo explicado en clase tiene ahora respaldo indirecto: con pistas, el recuerdo se acerca al típico (EV-09, EV-11). Sigue siendo hipótesis por qué ocurre (ahorro de energía).
+**Alta** desde el 2026-12-03 (antes, media). El patrón aparece en tres fuentes propias independientes (U01, varias familias y el apoyo especializado), y la parte de tareas y fechas tiene respaldo de un metaanálisis sobre memoria prospectiva (EV-07). Lo explicado en clase tiene ahora respaldo indirecto: con pistas, el recuerdo se acerca al típico (EV-09, EV-11). Sigue siendo hipótesis por qué ocurre (ahorro de energía).
 
 *Antes decía:* "Media. La observación propia es muy consistente entre familias, pero la literatura que encontramos es indirecta: estudia la generalización de habilidades sociales en edades tempranas, no el contexto académico."
 

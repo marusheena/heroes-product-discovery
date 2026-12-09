@@ -22,7 +22,7 @@ Una sesión de estudio está llena de pausas pequeñas: beber agua, ir al baño,
 ## Qué hemos observado
 
 - **Observación de campo (U01).** El estudiante está haciendo una tarea, se levanta para ir al baño y, al volver, ha perdido el hilo. No recuerda en qué punto estaba ni cuál era el siguiente paso.
-- **Familias, aula TEA y docentes.** Pendiente de revisar si el patrón aparece en la investigación propia.
+- **Familias, apoyo especializado y docentes.** Pendiente de revisar si el patrón aparece en la investigación propia.
 
 ## Qué dice la investigación
 
@@ -54,7 +54,7 @@ Una sesión de estudio está llena de pausas pequeñas: beber agua, ir al baño,
 
 ## Lo que no sabemos
 
-- Si el patrón aparece en las familias, el aula TEA y el profesorado de la investigación propia.
+- Si el patrón aparece en las familias, el apoyo especializado y el profesorado de la investigación propia.
 - Cuánto tiempo de pausa basta para perder el hilo, y si varía por persona, por día y por tipo de tarea (ver INS-09).
 - Si el resumen al volver reduce el tiempo de rearranque. Es una hipótesis para el piloto.
 - Cómo es en alumnado con TDAH, donde hay más literatura sobre interrupciones. Pendiente de revisar.

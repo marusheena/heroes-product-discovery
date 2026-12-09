@@ -20,7 +20,7 @@ Por la tarde el estudiante puede parecer difícil o cerrado sin poder explicar p
 ## Qué hemos observado
 
 - **Observación de campo (U01).** El estudiante puede no saber si está cansado, confuso, asustado o enfadado, o confundir unas emociones con otras. Si hay algo sin procesar, el trabajo de la tarde se bloquea.
-- **Aula TEA.** Las profesionales observan el estado emocional del estudiante antes de intentar cualquier contenido.
+- **Apoyo especializado.** Las profesionales observan el estado emocional del estudiante antes de intentar cualquier contenido.
 
 ## Qué dice la investigación
 
@@ -46,7 +46,7 @@ Por la tarde el estudiante puede parecer difícil o cerrado sin poder explicar p
 
 ## Confianza
 
-**Alta.** Coinciden la observación de campo, el aula TEA y un meta-análisis.
+**Alta.** Coinciden la observación de campo, el apoyo especializado y un meta-análisis.
 
 ## Fuentes
 

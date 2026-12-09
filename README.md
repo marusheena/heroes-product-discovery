@@ -7,7 +7,7 @@ Este repositorio publica el discovery de HEROES: la investigación con la que se
 ## De dónde sale
 
 - **17 años de observación directa** acompañando a un estudiante autista en todas las etapas educativas que ha cursado.
-- **Una investigación cualitativa con 12 participantes:** 7 familias, 2 profesionales de aula TEA y 3 docentes.
+- **Una investigación cualitativa con 12 participantes:** 7 familias, 2 profesionales de apoyo especializado en autismo y 3 docentes.
 - **Literatura científica** que contrasta cada hallazgo, con una ficha por fuente.
 
 ## Qué hay aquí
@@ -53,7 +53,7 @@ Además:
 
 ## Privacidad
 
-Aquí no hay datos que identifiquen a estudiantes, menores ni familias: ni nombres, ni centros, ni cursos, ni asignaturas concretas, ni datos de salud. Las personas se citan con un código (U01 para la observación de campo, P01 para familias, A01 para profesionales de aula TEA y D01 para docentes).
+Aquí no hay datos que identifiquen a estudiantes, menores ni familias: ni nombres, ni centros, ni cursos, ni asignaturas concretas, ni datos de salud. Las personas se citan con un código (U01 para la observación de campo, P01 para familias, A01 para profesionales de apoyo especializado en autismo y D01 para docentes).
 
 ## Autoría y licencia
 

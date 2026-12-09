@@ -19,7 +19,7 @@ Qué le pasa al alumnado o a las familias si nadie lo tiene en cuenta.
 
 ## Qué hemos observado
 
-Evidencia propia: observación de campo, familias, aula TEA y docentes. Las personas se citan con su código (U01, P01, A01, D01) o por perfil, nunca por su nombre.
+Evidencia propia: observación de campo, familias, apoyo especializado y docentes. Las personas se citan con su código (U01, P01, A01, D01) o por perfil, nunca por su nombre.
 
 ## Qué dice la investigación
 

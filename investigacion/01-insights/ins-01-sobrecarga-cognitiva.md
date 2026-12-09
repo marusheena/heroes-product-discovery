@@ -21,7 +21,7 @@ Ver todas las tareas pendientes de golpe basta para bloquear al estudiante antes
 
 - **Observación de campo (U01), en todas las etapas que ha cursado.** El estudiante puede ejecutar si la unidad de trabajo es pequeña y está bien delimitada. Por encima de cierto número de cosas a la vez, colapsa. Al llegar a casa necesita un periodo de descompresión antes de poder trabajar.
 - **Familias (formularios).** Empezar una tarea es lo que más cuesta en 6 de 7 casos. Una familia describe que el estudiante arranca con tareas mecánicas ("hacer X ejercicios") y se colapsa ante cualquier cosa que exija organizar, decidir o recordar qué hay que hacer.
-- **Aula TEA.** Las profesionales estructuran y fraccionan el trabajo antes de presentarlo. Una de ellas lo resume así: "Lo que vale para algunos para otros no, depende mucho de cada alumno y también de cómo esté ese día".
+- **Apoyo especializado.** Las profesionales estructuran y fraccionan el trabajo antes de presentarlo. Una de ellas lo resume así: "Lo que vale para algunos para otros no, depende mucho de cada alumno y también de cómo esté ese día".
 
 ## Qué dice la investigación
 
@@ -53,7 +53,7 @@ Ver todas las tareas pendientes de golpe basta para bloquear al estudiante antes
 
 ## Confianza
 
-**Alta.** Coinciden la observación de campo, las familias, el aula TEA y la literatura científica.
+**Alta.** Coinciden la observación de campo, las familias, el apoyo especializado y la literatura científica.
 
 ## Fuentes
 

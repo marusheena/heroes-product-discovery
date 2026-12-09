@@ -27,7 +27,7 @@ Si HEROES cambia de golpe, deja de ser el punto estable justo cuando más falta 
 
 - **Observación de campo (U01).** A mitad de trimestre cambió la organización de la semana: qué se hacía cada día y dónde. El cambio se anunció y tenía motivos claros. Aun así, el estudiante tardó semanas en asimilarlo: recordar qué tocaba cada día, qué llevar y si había que estudiar o no. Con apoyo en casa lo fue dominando, pero en la semana de exámenes se notó de nuevo.
 - **Observación de la PM como usuaria.** Cuando una aplicación de uso diario cambia su diseño completo, cuesta volver a encontrar las funciones de siempre. Es una experiencia personal, no evidencia sobre el alumnado.
-- **Familias, aula TEA y docentes.** Pendiente de revisar si el patrón aparece en los datos de la investigación propia.
+- **Familias, apoyo especializado y docentes.** Pendiente de revisar si el patrón aparece en los datos de la investigación propia.
 - **Inferencia de la PM, sin contrastar:** en niñas y niños más pequeños, con más necesidades de apoyo o con menos apoyos alrededor, el mismo cambio cuesta mucho más.
 
 ## Qué dice la investigación
@@ -65,13 +65,13 @@ Si HEROES cambia de golpe, deja de ser el punto estable justo cuando más falta 
 
 ## Lo que no sabemos
 
-- Si las familias, el aula TEA y el profesorado de la investigación describen el mismo patrón.
+- Si las familias, el apoyo especializado y el profesorado de la investigación describen el mismo patrón.
 - Cuánto dura la adaptación y qué la acorta.
 - Si los resultados sobre interfaces, con una muestra pequeña de personas adultas, se cumplen en alumnado más joven.
 
 ## Confianza
 
-**Media.** La dificultad ante los cambios forma parte de los criterios diagnósticos del autismo, y la literatura respalda que los cambios grandes cuestan y aumentan la ansiedad, y hay un estudio específico sobre cambios de interfaz. La evidencia propia es la observación de un solo caso (U01). Falta revisar los datos de la investigación con familias, aula TEA y docentes.
+**Media.** La dificultad ante los cambios forma parte de los criterios diagnósticos del autismo, y la literatura respalda que los cambios grandes cuestan y aumentan la ansiedad, y hay un estudio específico sobre cambios de interfaz. La evidencia propia es la observación de un solo caso (U01). Falta revisar los datos de la investigación con familias, apoyo especializado y docentes.
 
 ## Fuentes
 

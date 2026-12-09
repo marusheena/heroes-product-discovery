@@ -8,7 +8,7 @@ responsable: Maruxa Moreira (PM)
 
 Una ficha por fuente externa: estudios, revisiones, guías y datos institucionales que respaldan los insights, las ideas y los PRD. Cada ficha separa lo que dice la fuente (dato) de cómo lo usamos en HEROES (inferencia) y declara su fiabilidad.
 
-La investigación propia (familias, aula TEA, docentes y la observación de campo de U01) no va aquí: está en `investigacion/01-insights/`.
+La investigación propia (familias, apoyo especializado, docentes y la observación de campo de U01) no va aquí: está en `investigacion/01-insights/`.
 
 Las fichas se añaden por tandas. Todas las fuentes que citan los insights tienen ficha.
 
@@ -66,9 +66,11 @@ Las fichas se añaden por tandas. Todas las fuentes que citan los insights tiene
 | EV-48 | Conrad et al. (2021). Intervenciones mediadas por las familias | Metaanálisis | Alta | INS-06 |
 | EV-49 | Fernández Cerero et al. (2024). Familias y deberes en Secundaria | Estudio observacional (cualitativo) | Baja | INS-05, INS-06 |
 | EV-50 | Merino Martínez et al. (2026). Lo que necesitan las familias en atención temprana en España | Estudio observacional (cualitativo) | Media | INS-06 |
+| EV-51 | Pinaque (coord.) (2026). Autismo, ¿preparamos las aulas? | Guía o divulgación | Baja | INS-06, INS-12 |
 | EV-52 | Park et al. (2020). Acoso escolar al alumnado autista | Metaanálisis | Alta | IDEA-10 |
 | EV-53 | Clayton et al. (2026). Autoestima en adolescentes autistas | Metaanálisis | Alta | IDEA-10 |
 | EV-54 | Luke et al. (2012). Dificultades para tomar decisiones | Estudio observacional | Media | INS-12 |
+| EV-55 | Hume et al. (2021). Prácticas basadas en evidencia (NCAEP) | Revisión sistemática | Alta | IDEA-07, INS-12 |
 
 ## Informes de investigación
 

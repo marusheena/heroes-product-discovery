@@ -11,7 +11,7 @@ relacionados: [INS-05]
 
 ## Qué es
 
-Cuando se pregunta a familias, profesionales de aula TEA y docentes qué necesitarían, todas describen lo mismo: alguien disponible en el momento exacto, que sepa qué hay que hacer, que no se agote y que acompañe con una distancia emocional que la familia no siempre puede mantener. Nadie pide una app. Piden una acompañante.
+Cuando se pregunta a familias, profesionales de apoyo especializado en autismo y docentes qué necesitarían, todas describen lo mismo: alguien disponible en el momento exacto, que sepa qué hay que hacer, que no se agote y que acompañe con una distancia emocional que la familia no siempre puede mantener. Nadie pide una app. Piden una acompañante.
 
 ## Por qué importa
 
@@ -20,7 +20,7 @@ Define cómo tiene que sentirse HEROES. Si se percibe como otra herramienta de t
 ## Qué hemos observado
 
 - **Familias.** "Una persona dedicada exclusivamente a él, que esté a su lado y que le vaya indicando qué hacer". "Un duendecillo que estuviera al lado de él orientándole y dirigiéndole para que no se despiste". Prefieren a alguien externo, porque con la familia aparecen el conflicto y la pérdida de paciencia.
-- **Aula TEA.** "Un dispositivo que ayude al alumno a organizar sus ideas en el momento". "Algo que leyera las necesidades del alumno en todo momento y se adaptase".
+- **Apoyo especializado.** "Un dispositivo que ayude al alumno a organizar sus ideas en el momento". "Algo que leyera las necesidades del alumno en todo momento y se adaptase".
 - **Profesorado.** Pide una especialista de apoyo dentro del aula con quien coordinarse.
 
 ## Qué dice la investigación

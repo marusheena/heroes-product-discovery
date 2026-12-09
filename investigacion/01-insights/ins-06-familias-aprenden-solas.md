@@ -19,7 +19,7 @@ Cada familia empieza desde cero y aprende a destiempo, cuando el problema ya ha 
 
 ## Qué hemos observado
 
-- **Investigación cualitativa.** Familias, aula TEA y docentes que no se conocen describen los mismos patrones con sus propias palabras. Es el origen de los nueve insights de esta carpeta.
+- **Investigación cualitativa.** Familias, apoyo especializado y docentes que no se conocen describen los mismos patrones con sus propias palabras. Es el origen de los nueve insights de esta carpeta.
 - **Observación de campo (U01).** Las estrategias que funcionan se aprendieron solas, durante años, sin que nadie las explicara de antemano.
 
 ## Qué dice la investigación
