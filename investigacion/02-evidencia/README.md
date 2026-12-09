@@ -66,6 +66,9 @@ Las fichas se añaden por tandas. Todas las fuentes que citan los insights tiene
 | EV-48 | Conrad et al. (2021). Intervenciones mediadas por las familias | Metaanálisis | Alta | INS-06 |
 | EV-49 | Fernández Cerero et al. (2024). Familias y deberes en Secundaria | Estudio observacional (cualitativo) | Baja | INS-05, INS-06 |
 | EV-50 | Merino Martínez et al. (2026). Lo que necesitan las familias en atención temprana en España | Estudio observacional (cualitativo) | Media | INS-06 |
+| EV-52 | Park et al. (2020). Acoso escolar al alumnado autista | Metaanálisis | Alta | IDEA-10 |
+| EV-53 | Clayton et al. (2026). Autoestima en adolescentes autistas | Metaanálisis | Alta | IDEA-10 |
+| EV-54 | Luke et al. (2012). Dificultades para tomar decisiones | Estudio observacional | Media | INS-12 |
 
 ## Informes de investigación
 
