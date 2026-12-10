@@ -3,7 +3,7 @@ id: INS-12
 titulo: Lo imprevisto bloquea, lo anticipado da seguridad
 estado: borrador
 confianza: alta
-ultima_revision: 2026-12-05
+ultima_revision: 2026-12-10
 relacionados: [INS-01, INS-07, INS-10, INS-11]
 ---
 
@@ -20,6 +20,7 @@ Esta rigidez se suele leer como cabezonería o falta de voluntad, y lleva a choq
 ## Qué hemos observado
 
 - **Observación de campo (U01), en todas las etapas.** La falta de flexibilidad ha sido una de las barreras con las que más se choca al acompañar el estudio. Los cambios sin avisar bloquean, y anticipar lo que va a pasar ayuda a empezar.
+- **Observación de campo (U01), en Primaria.** Salir de casa un minuto más tarde, o incluso un minuto antes, de lo habitual podía acabar en una crisis. Lo imprevisto no tiene que ser grande para bloquear. El libro *Autismo: ¿Preparamos las aulas?* (EV-51) lo describe como "la gota que colma el vaso": el estrés se acumula a lo largo del día.
 - **Apoyo especializado.** Las profesionales anticipan la estructura de cada sesión y avisan antes de cualquier cambio de actividad. El estudiante sabe en todo momento qué viene después.
 - **Familias.** En casa la anticipación se aplica mucho menos: la tarea se comunica cuando llega el momento de hacerla, sin estructura previa.
 

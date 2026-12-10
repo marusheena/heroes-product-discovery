@@ -1,6 +1,6 @@
 ---
 estado: borrador
-ultima_revision: 2026-12-04
+ultima_revision: 2026-12-10
 responsable: Maruxa Moreira (PM)
 relacionados: [INS-01, INS-02, INS-10, INS-12]
 ---
@@ -9,13 +9,22 @@ relacionados: [INS-01, INS-02, INS-10, INS-12]
 
 Qué hace exactamente el adaptador de HEROES cuando recibe el enunciado de una tarea, un trabajo o un ejercicio de práctica. Es la base de la especificación del adaptador y de sus evals.
 
-Son 21 reglas. Cada regla dice qué hacer, por qué, en qué se apoya, con qué confianza y cómo se comprueba. La confianza sigue el criterio de los insights: **alta** si coinciden la investigación propia y la literatura; **media** si solo hay una de las dos, o la literatura es indirecta; **baja** si no está contrastada.
+Son 24 reglas. Cada regla dice qué hacer, por qué, en qué se apoya, con qué confianza y cómo se comprueba. La confianza sigue el criterio de los insights: **alta** si coinciden la investigación propia y la literatura; **media** si solo hay una de las dos, o la literatura es indirecta; **baja** si no está contrastada.
 
-## El principio que manda sobre todas
+## Los principios que mandan sobre todos
 
 **Adaptar sin recortar.** El enunciado adaptado conserva todas las partes, todo el contenido y el mismo nivel de exigencia. Solo cambia la forma. (INS-10)
 
 - **Cómo se comprueba:** cada cosa que pide el enunciado original aparece en el adaptado. No se ha eliminado ninguna parte ni se ha rebajado lo que se pide.
+
+### R-22. Lo justo
+
+La versión adaptada no tarda mucho más en leerse que el original. Cada frase que se añade tiene que ayudar a hacer la tarea. A veces adaptar es solo reordenar (R-20).
+
+- **Por qué:** cada frase de más es texto que leer y procesar antes de empezar. Si la adaptación es mucho más larga, añade carga en lugar de quitarla (INS-01).
+- **Fuentes:** decisión de diseño de la PM al escribir la ficha del ejemplo del system prompt (2026-12-10). INS-01.
+- **Confianza:** baja. Decisión de diseño sin contrastar.
+- **Cómo se comprueba:** alarma automática: un programa cuenta las palabras del original y de la adaptación. Si la adaptación es mucho más larga, avisa y la PM la revisa. No es un aprobado o un suspenso, porque en un enunciado corto la adaptación puede necesitar ser más larga. El límite se decide después de pasar los casos de prueba. Referencia: la ficha del ejemplo tiene las mismas palabras que su original (163).
 
 ---
 
@@ -36,6 +45,14 @@ Los verbos abiertos ("justifica", "analiza", "valora", "comenta") se convierten 
 
 No se escribe "al menos": en la práctica el estudiante hace el número que se le pide, así que ese número es el nivel que se exige.
 
+Tres verbos tienen una forma concreta (decisión de la PM al escribir la ficha del ejemplo, 2026-12-10):
+
+- **Comparar:** un paso para cómo era una cosa y otro para cómo era la otra. La frase para empezar del segundo usa "en cambio", que hace la comparación.
+- **Justificar:** escribir las causas y unirlas a su consecuencia con "porque".
+- **Valorar con dos opciones en la pregunta:** elegir una de las dos (ver R-04).
+
+El último paso del enunciado dice cuándo se ha terminado: "Con eso, has terminado" (P-10).
+
 Si no hay nada que contar (ni en el enunciado ni en los apuntes), en lugar de un número se da una estructura con partes con nombre. El estudiante termina cuando ha escrito todas las partes. "Escribe una redacción sobre tu verano" pasa a "Escribe tres frases: dónde estuviste, qué hiciste y qué es lo que más te gustó". Las preguntas concretas funcionan mejor que las generales (IDEA-04). Esta parte es una decisión de diseño provisional, pendiente de validar con el apoyo especializado y en el piloto.
 
 - **Por qué:** sin una acción concreta, el estudiante no sabe por dónde empezar. Las familias convierten las preguntas de desarrollo en un número fijo de puntos ("causas: 5, consecuencias: 4"). Hay estudios que apuntan a que responder preguntas que piden inferir cuesta más que inferir mientras se lee (ver R-03).
@@ -45,10 +62,10 @@ Si no hay nada que contar (ni en el enunciado ni en los apuntes), en lugar de un
 
 ### R-03. Lo implícito se dice
 
-Lo que el enunciado da por sobreentendido (que hay que usar el tema 3, que la respuesta va en una tabla, que hay que dar un ejemplo) se escribe.
+Lo que el enunciado da por sobreentendido (que hay que usar el tema 3, que la respuesta va en una tabla, que hay que dar un ejemplo) se escribe. Solo lo que se deduce del enunciado: los puntos de una estructura salen del enunciado, nunca de la respuesta modelo.
 
 - **Por qué:** lo implícito obliga a inferir. En tres experimentos, lectores autistas generaban inferencias sobre la emoción de un personaje mientras leían, pero lo hacían peor que otros grupos cuando se les preguntaba de forma explícita por ella (Tirado et al., 2016). Otro estudio del mismo equipo, con seguimiento de la mirada, encontró la misma precisión en preguntas inferenciales que en el grupo de comparación, aunque con otra estrategia de lectura (Micai et al., 2017). La evidencia es mixta y se centra en emociones.
-- **Fuentes:** W3C, patrón "Explain Implied Content". Tirado et al. (2016). Micai et al. (2017).
+- **Fuentes:** W3C, patrón "Explain Implied Content". Tirado et al. (2016). Micai et al. (2017). Rum et al. (2026), citado en la ficha del ejemplo: lo que cuesta no es entender las emociones, sino integrar el contexto que no se dice.
 - **Confianza:** media.
 - **Cómo se comprueba:** revisión con LLM como juez: ¿hay algo que haya que saber para hacer el paso y que no está escrito?
 
@@ -56,10 +73,21 @@ Lo que el enunciado da por sobreentendido (que hay que usar el tema 3, que la re
 
 Las preguntas sobre intenciones, emociones u opiniones ("¿qué opinas?", "¿por qué crees que el autor…?") se convierten en pasos con una estructura de respuesta explícita.
 
+Si la pregunta da dos opciones, el paso pide elegir una: una elección cerrada genera menos incertidumbre que una opinión abierta (P-03). Y dice que vale cualquiera de las opciones si se apoya con lo que pide el enunciado: "Vale cualquiera de las dos si la apoyas con hechos". Decisión de la PM, 2026-12-10, a partir del informe sobre la opinión.
+
 - **Por qué:** un meta-análisis de 36 estudios encontró que las personas autistas comprenden peor los textos con mucho contenido social que los que tienen poco.
 - **Fuentes:** Brown et al. (2013). Tirado et al. (2016), preguntas sobre emociones. Análisis propio de libros de texto.
 - **Confianza:** media. La evidencia es sobre comprensión de textos, no sobre enunciados. Cuando el enunciado no da la estructura, no hay material del que sacar el número de razones, así que se piden dos. Es un punto de partida, pendiente de validar con profesionales de apoyo especializado en autismo y pedagogía terapéutica y de ajustar con lo que se mida en el piloto.
-- **Cómo se comprueba:** si el enunciado pide opinión o interpretación, el paso da la estructura de la respuesta: "una frase con tu opinión y dos razones", si el enunciado no dice otra cosa. Si el enunciado da la estructura (por ejemplo, "argumenta con dos ejemplos"), el paso sigue la del enunciado, igual que con los números en R-02.
+- **Cómo se comprueba:** si el enunciado pide opinión o interpretación, el paso da la estructura de la respuesta: "una frase con tu opinión y dos razones", si el enunciado no dice otra cosa. Si la pregunta da dos opciones, el paso pide elegir una y dice que vale cualquiera si se apoya. Si el enunciado da la estructura (por ejemplo, "argumenta con dos ejemplos"), el paso sigue la del enunciado, igual que con los números en R-02.
+
+### R-24. El formato de la respuesta lo marca el enunciado
+
+Si el enunciado dice "Explica", la respuesta se redacta. No se cambia a tablas ni casillas si el enunciado no las pide. Responder en lista puede ser una opción del perfil del estudiante (IDEA-13), no una decisión del adaptador.
+
+- **Por qué:** cambiar el formato puede cambiar lo que se evalúa, y algunos formatos cuestan más de escribir a mano.
+- **Fuentes:** decisión de diseño de la PM al escribir la ficha del ejemplo (2026-12-10).
+- **Confianza:** baja. Decisión de diseño sin contrastar. Falta buscar literatura sobre escritura a mano en autismo.
+- **Cómo se comprueba:** revisión con LLM como juez: ¿la adaptación pide un formato de respuesta distinto del que pide el enunciado?
 
 ---
 
@@ -94,6 +122,8 @@ Sin metáforas, modismos, ironía ni dobles sentidos en las instrucciones. Si el
 
 Las palabras poco frecuentes se cambian por otras comunes. Una palabra con varios significados solo se cambia si en esa frase se puede entender de dos maneras, sobre todo cuando uno de los significados es técnico en la asignatura (por ejemplo, "reducir" en un enunciado de cocina). Si el contexto deja claro el significado, se deja tal cual. Los términos técnicos de la asignatura no se cambian, porque forman parte del nivel, pero se explican la primera vez. La explicación va en la instrucción, en una frase corta después del paso. Si el término es abstracto, se añade un ejemplo de la vida cotidiana que nunca sale del propio ejercicio. Si la pregunta es sobre ese término (por ejemplo, "Define democracia"), no se explica, porque sería dar la respuesta: se convierte en un paso de búsqueda ("Busca en tus apuntes la definición de democracia. Escríbela con tus palabras").
 
+Las palabras de tiempo vagas se concretan sin cambiar el sentido: "una mejora real inmediata" pasa a "mejoraron de verdad la vida de la población de aquella época" (ficha del ejemplo, 2026-12-10).
+
 - **Por qué:** el conocimiento semántico es el factor que más explica la comprensión lectora en autismo (57% de la varianza). Open Book sustituye palabras raras y polisémicas.
 - **Fuentes:** Brown et al. (2013). Barbu et al. (2013). Cerga-Pashoja et al. (2019). W3C, patrón "Use Clear Words". Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
 - **Confianza:** alta. Coinciden la literatura y la observación de campo.
@@ -117,6 +147,15 @@ Sin dobles negaciones ni oraciones metidas dentro de otras. Voz activa y tiempos
 - **Confianza:** media. Pauta de expertos y observación propia, sin estudio específico en alumnado autista.
 - **Cómo se comprueba:** revisión con LLM como juez.
 
+### R-23. Sin referencias a otros pasos
+
+No se remite a otro paso por su número ("los problemas del paso 1") ni se escribe "lo de antes". Se nombra otra vez lo que se quiere decir.
+
+- **Por qué:** los pasos se ven de uno en uno, y al cambiar de pregunta la anterior se aparta (P-02). Un número de paso obliga a recordar o a volver atrás, y se confunde entre preguntas.
+- **Fuentes:** decisión de diseño de la PM al escribir la ficha del ejemplo (2026-12-10).
+- **Confianza:** baja. Decisión de diseño sin contrastar.
+- **Cómo se comprueba:** regla automática: ningún paso contiene "paso" seguido de un número ni "lo de antes".
+
 ---
 
 ## C. La forma
@@ -132,12 +171,12 @@ Antes del primer paso, la pantalla dice cuántos pasos hay. El número lo cuenta
 
 ### R-12. Siempre la misma forma
 
-Todos los pasos tienen las mismas partes y en el mismo orden: instrucción, frase para empezar y pista. Mismo tipo de contenido, misma forma.
+La ficha tiene siempre la misma estructura: preguntas con bloques de contexto y de pasos, en el orden en que se leen. Dentro de una pregunta, los bloques se suman y no desaparecen. La frase para empezar y la pista son opcionales desde el system prompt 0.4 (R-14 y R-15), pero cuando aparecen van siempre en el mismo sitio. Mismo tipo de contenido, misma forma.
 
 - **Por qué:** contenedor predecible con contenido que cambia (INS-12). Los apoyos visuales que muestran expectativas y secuencias son práctica basada en evidencia.
 - **Fuentes:** INS-12. Steinbrenner et al. (2020), apoyos visuales.
 - **Confianza:** alta.
-- **Cómo se comprueba:** regla automática sobre la estructura de salida: todos los pasos tienen los tres campos.
+- **Cómo se comprueba:** regla automática sobre la estructura de salida: el JSON tiene las casillas y los tipos de bloque del formato. Hasta el system prompt 0.3 se comprobaba que todos los pasos tuvieran tres partes. En el proyecto 1, esa eval se sustituyó por la alarma de R-22 (decisión de la PM, 2026-12-10).
 
 ### R-13. Lo que se pide, marcado
 
@@ -152,16 +191,18 @@ En cada instrucción se marca lo que hay que entregar (por ejemplo, en negrita: 
 
 ## D. La ayuda para empezar
 
-### R-14. Una frase para empezar
+### R-14. Una frase para empezar, cuando ayuda
 
-Cada paso incluye el principio de la respuesta para completar: "La fotosíntesis es importante para los seres vivos porque…".
+Un paso incluye el principio de la respuesta para completar: "La fotosíntesis es importante para los seres vivos porque…". Desde el system prompt 0.4 es opcional: solo va cuando ayuda a arrancar a escribir. En un paso como "Busca en tus apuntes cuáles eran esas condiciones" no hace falta (R-22).
 
 - **Por qué:** empezar es lo que más cuesta en 6 de 7 familias. El modelado (mostrar cómo se hace) es práctica basada en evidencia.
 - **Fuentes:** INS-01. INS-10. Steinbrenner et al. (2020), modelado.
 - **Confianza:** alta.
-- **Cómo se comprueba:** cada paso tiene una frase para empezar que no contiene la respuesta.
+- **Cómo se comprueba:** cuando hay frase para empezar, no contiene la respuesta.
 
 ### R-15. Una pista de dónde buscar, sin dar la respuesta
+
+Desde el system prompt 0.4, la pista es opcional: solo va cuando hace falta. Si basta con decir dónde mirar, eso va en el propio paso ("Busca en tus apuntes…", R-21).
 
 La pista orienta (dónde mirar, qué buscar) pero no resuelve. Si el enunciado no se apoya en ningún material, la pista da preguntas concretas que guían la respuesta.
 
@@ -193,6 +234,8 @@ El adaptado pone en un bloque aparte, "Lo que dice el enunciado", todo lo que tr
 Un elemento por línea, en lista, y sin pronombres: "Las dos bolsas se meten en una piscina", no "Las dos se meten" (R-09). Si el enunciado no trae nada (por ejemplo, una redacción sobre tu verano), el bloque va vacío y la pantalla no lo enseña.
 
 La lista solo se escribe cuando los datos están mezclados en un texto largo. Si el enunciado es corto y los datos ya se ven en él (por ejemplo, "Calcula el área de un rectángulo de 8 cm de largo y 5 cm de ancho"), la lista también va vacía y la pantalla no enseña el bloque, ni siquiera el título. Un título sin nada debajo puede hacer pensar que algo ha fallado, y repetir lo que ya está claro es añadir texto (INS-01, R-20). Decisión de la PM, 2026-12-01.
+
+Un párrafo que da contexto no es una lista de datos. En el ejemplo del system prompt (Revolución Industrial), el párrafo inicial va como bloque de contexto, delante de la pregunta que lo necesita, y las respuestas salen de los apuntes. Desde el system prompt 0.4, la casilla se llama `datos` y solo se usa en problemas con datos mezclados en un texto largo. Decisión de la PM, 2026-12-10.
 
 El nombre del bloque es provisional: es más literal que "Lo que te da", que puede entenderse como entregar algo físico. Se valida con el apoyo especializado y en el piloto.
 
@@ -240,6 +283,8 @@ Si en esa asignatura el dibujo es lo que se evalúa (por ejemplo, Dibujo técnic
 
 Si una parte del enunciado ya es literal y clara, no se reescribe. El adaptador solo añade las ayudas: frase para empezar, pista y qué se entrega. "Observa la imagen de la página 45 y describe lo que ves" pasa a "Observa la imagen de la página 45. Escribe tres frases: quién aparece, qué está pasando y dónde ocurre". No se adapta por adaptar, pero siempre se acompaña.
 
+A veces adaptar es solo reordenar: primero el contexto y después lo que hay que hacer, sin retorcer el enunciado. Así se hizo la pregunta 2 del ejemplo del system prompt (2026-12-10).
+
 - **Por qué:** reescribir lo que ya está claro no ayuda y puede cambiar el significado, lo que va contra adaptar sin recortar.
 - **Fuentes:** decisión de diseño de la PM (2026-11-19). Principio general (INS-10).
 - **Confianza:** baja. Decisión de diseño sin contrastar.
@@ -248,6 +293,8 @@ Si una parte del enunciado ya es literal y clara, no se reescribe. El adaptador 
 ### R-21. Nunca se inventa el contenido de un material que no se ha pegado
 
 Si el enunciado se refiere a una imagen, un texto o una tabla que no se ha pegado, el adaptador lo nombra y ayuda a trabajar con él, pero no dice lo que contiene.
+
+Si el enunciado nombra algo que no está escrito en él (por ejemplo, lo visto en clase), el paso dice dónde mirarlo: "Busca en tus apuntes…" (2026-12-10).
 
 - **Por qué:** el adaptador no ve ese material. Si lo describe, da al estudiante información falsa.
 - **Fuentes:** decisión de diseño de la PM (2026-11-19).
@@ -262,6 +309,9 @@ Si el enunciado se refiere a una imagen, un texto o una tabla que no se ha pegad
 - **Dibujar como acción (R-19).** En la observación de campo (U01), lo que bloquea no es dibujar sino que se exija un dibujo exacto. Falta contrastarlo con la literatura y con el apoyo especializado.
 - **Número de razones en las preguntas de opinión (R-04).** Se piden dos como punto de partida. Hay que preguntar a profesionales de apoyo especializado en autismo y pedagogía terapéutica si es lo adecuado, y comprobar en el piloto si se queda corto o pide demasiado.
 - **Reglas pendientes de validar (R-17 y R-18).** Hay que comprobar dos cosas. Primero, en los criterios de evaluación del currículo oficial de cada etapa: ¿interpretar los datos escondidos en palabras o distinguir los datos que sobran forma parte de lo que se evalúa? Después, con profesionales de apoyo especializado en autismo y pedagogía terapéutica: ¿señalar esos datos con una pista ayuda sin bajar el nivel? Hasta entonces, las dos reglas mantienen confianza media.
+- **Límite de "lo justo" (R-22).** No sabemos cuánto más larga puede ser una adaptación antes de añadir carga. Se decide después de pasar los casos de prueba.
+- **Formato de respuesta y escritura a mano (R-24).** Falta buscar literatura sobre escritura a mano en autismo antes de reforzar la regla.
+- **Preguntas de opinión (R-04).** El informe sobre la opinión cita estudios que están pendientes de verificar uno a uno. Ninguno investiga de forma directa por qué cuesta responder "¿qué opinas?". Hasta verificarlos, la confianza de R-04 no cambia.
 - **Lectura fácil (UNE 153101 EX).** No hemos podido consultar el texto de la norma, que es de pago. Hay que revisarla antes de cerrar las reglas del lenguaje.
 - **Ejemplos resueltos.** No hemos encontrado evidencia específica en alumnado autista. La síntesis de Root et al. (2021) no los recoge. Ver la tarea de investigación pendiente.
 - **Edad.** Casi toda la evidencia científica del lenguaje (R-05 a R-09) viene de personas adultas. En Primaria y ESO hay evidencia propia de que adaptar funciona: en Primaria, el orientador, parte del profesorado y la familia adaptaban los enunciados de U01 y los entendía, y las profesionales de apoyo especializado en autismo adaptan los exámenes. Funcionan el vocabulario concreto, el lenguaje literal, las frases cortas, las negritas, los ejemplos y los enunciados directos. Lo que falta es saber si los umbrales concretos (por ejemplo, 15 palabras por frase) son los adecuados a cada edad.
@@ -274,6 +324,7 @@ Si el enunciado se refiere a una imagen, un texto o una tabla que no se ha pegad
 - Brown, H. M., Oram-Cardy, J. y Johnson, A. (2013). A meta-analysis of the reading comprehension skills of individuals on the autism spectrum. *Journal of Autism and Developmental Disorders*. https://doi.org/10.1007/s10803-012-1638-1
 - Cerga-Pashoja, A., Gaete, J., Shishkova, A. y Jordanova, V. (2019). *Frontiers in Psychiatry*. Ver INS-02.
 - Kalandadze, T., Norbury, C., Nærland, T. y Næss, K. A. B. (2018). Figurative language comprehension in individuals with autism spectrum disorder: A meta-analytic review. *Autism*, 22(2), 99-117. https://doi.org/10.1177/1362361316668652
+- Rum, Y., Feldman, N., Genzer, S., Allison, C., Golan, O., Perry, A. y Baron-Cohen, S. (2026). Nuances of double empathy in autistic and non-autistic people: examination using the empathic accuracy paradigm. *Molecular Autism*. https://doi.org/10.1186/s13229-026-00723-2
 - Root, J. R., Ingelin, B. y Cox, S. K. (2021). Teaching mathematical word problem solving to students with autism spectrum disorder: A best-evidence synthesis. *Education and Training in Autism and Developmental Disabilities*, 56(4), 420-436. https://commons.emich.edu/fac_sch2021/139
 - Steinbrenner, J. R. et al. (2020). *Evidence-based practices for children, youth, and young adults with autism*. National Clearinghouse on Autism Evidence and Practice, University of North Carolina. https://ncaep.fpg.unc.edu/
 - Micai, M., Joseph, H., Vulchanova, M. y Saldaña, D. (2017). Strategies of readers with autism when responding to inferential questions: An eye-movement study. *Autism Research*, 10, 888-900. https://idus.us.es/handle/11441/73551

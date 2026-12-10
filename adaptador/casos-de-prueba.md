@@ -1,6 +1,6 @@
 ---
 estado: borrador
-ultima_revision: 2026-12-02
+ultima_revision: 2026-12-10
 responsable: Maruxa Moreira (PM)
 relacionados: [R-15, R-16, R-19, R-20]
 ---
@@ -9,7 +9,7 @@ relacionados: [R-15, R-16, R-19, R-20]
 
 Enunciados para probar el prototipo del adaptador de enunciados. Solo enunciados inventados o de recursos públicos, nunca material real del alumnado.
 
-La especificación del prototipo pide 16 enunciados, dos por cada uno de sus 8 tipos de caso. Estos cinco son los primeros. El sexto comprueba algo que no está entre los 8 casos: que un enunciado que ya es claro no se complica. De cada uno está anotado lo que tiene que aparecer en el bloque "Lo que dice el enunciado", o que no tiene que aparecer.
+La especificación del prototipo pide 16 enunciados, dos por cada uno de sus 8 tipos de caso. Estos cinco son los primeros. El sexto comprueba algo que no está entre los 8 casos: que un enunciado que ya es claro no se complica. El séptimo es un examen real de licencia abierta, traducido del gallego, y sirve también para comparar con el prompt del libro *Autismo: ¿Preparamos las aulas?*. De cada uno está anotado lo que tiene que aparecer en el bloque "Lo que dice el enunciado", o que no tiene que aparecer.
 
 **Fuente de los cinco:** inventados con ayuda de IA (Google), noviembre de 2026. En el caso 5 se han quitado "servil" y "servilidad" del original, porque no estaba claro que "servilidad" esté en el diccionario.
 
@@ -81,6 +81,24 @@ Qué tiene que salir:
 - El paso no se divide en el proceso (dibujar el rectángulo, escribir la fórmula y sustituir). El adaptador no sabe si el estudiante ya domina el ejercicio, y desglosarlo para todo el mundo es repetir lo innecesario (INS-08). El desglose del proceso es una ayuda de la IDEA-07, que sí recuerda los ejercicios anteriores. Decisión de la PM, 2026-12-02. Vale igual para Primaria y Secundaria hasta que las pruebas con usuarios digan otra cosa.
 - La frase para empezar no lleva el resultado: "El área del rectángulo es…".
 - La pista no dice qué operación hay que hacer (R-15). Por ejemplo, no puede decir "multiplica el largo por el ancho".
+
+## 7. Ciencias Sociales: la línea del tiempo
+
+**Fuente:** libro *Autismo: ¿Preparamos las aulas?* (Octaedro, 2026, CC BY-NC 4.0), figura 19, ejercicio 4, **modificado** por la PM (2026-12-05) para que pida también las características. Es un examen real publicado con licencia abierta.
+
+> Haz una línea del tiempo indicando las partes en las que se divide la historia y pon alguna característica de cada etapa.
+
+El original está en gallego, porque el libro recoge materiales de centros de Galicia: "Fai unha liña do tempo indicando as partes nas que se divide a historia e pon algunha característica de cada etapa." Por ahora se prueba en castellano, para no mezclar el idioma con el resto de las reglas (decisión de la PM, 2026-12-10). Las pruebas en otros idiomas se harán cuando toque.
+
+Qué tiene que salir:
+
+- Primero, escribir en qué partes se divide la historia, **sin listarlas** (R-03, R-15).
+- Después, dibujar la línea del tiempo con esas partes (R-01, R-02).
+- Por último, escribir una característica de cada etapa.
+
+**Comparación con el prompt del libro (DEC-12).** El capítulo 13 del libro adapta este examen con ChatGPT y un prompt que empieza por "especialista en adaptación de materiales educativos para alumnado con TEA". Es decir, nombra el diagnóstico, que nuestro adaptador no nombra (DEC-12). Además, pone iconos a todo y no tiene límites como R-15, R-18 o R-20. Sirve como versión de comparación: pasar el caso 7 por los dos prompts y ver cuál cumple más reglas. Ojo: la versión del libro se hizo con el enunciado original, sin "pon alguna característica", así que hay que pasar su prompt también por el modificado.
+
+**Qué medir en la comparación, además de las reglas: si infantiliza.** Experiencia de la PM: cuando el prompt nombra el diagnóstico, la IA (ChatGPT y Claude) infantiliza mucho la respuesta, aunque se diga que la persona tiene 20 años. Señales: iconos y emojis, diminutivos, tono de cuento, palabras por debajo del nivel del curso, felicitaciones exageradas o explicar lo que el estudiante ya sabe. Es una observación, no un dato medido: este caso sirve para comprobarlo.
 
 ## Qué mirar al pasar los casos
 
