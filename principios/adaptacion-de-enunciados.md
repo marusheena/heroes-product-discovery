@@ -1,6 +1,6 @@
 ---
 estado: borrador
-ultima_revision: 2026-12-10
+ultima_revision: 2026-12-11
 responsable: Maruxa Moreira (PM)
 relacionados: [INS-01, INS-02, INS-10, INS-12]
 ---
@@ -9,7 +9,7 @@ relacionados: [INS-01, INS-02, INS-10, INS-12]
 
 Qué hace exactamente el adaptador de HEROES cuando recibe el enunciado de una tarea, un trabajo o un ejercicio de práctica. Es la base de la especificación del adaptador y de sus evals.
 
-Son 24 reglas. Cada regla dice qué hacer, por qué, en qué se apoya, con qué confianza y cómo se comprueba. La confianza sigue el criterio de los insights: **alta** si coinciden la investigación propia y la literatura; **media** si solo hay una de las dos, o la literatura es indirecta; **baja** si no está contrastada.
+Son 25 reglas. Cada regla dice qué hacer, por qué, en qué se apoya, con qué confianza y cómo se comprueba. La confianza sigue el criterio de los insights: **alta** si coinciden la investigación propia y la literatura; **media** si solo hay una de las dos, o la literatura es indirecta; **baja** si no está contrastada.
 
 ## Los principios que mandan sobre todos
 
@@ -41,7 +41,7 @@ Un enunciado que pide varias cosas ("explica, compara y justifica") se divide en
 
 ### R-02. Cada paso dice qué hacer en concreto
 
-Los verbos abiertos ("justifica", "analiza", "valora", "comenta") se convierten en una acción concreta con un número fijo de elementos. El número sale del material de clase, nunca lo inventa el adaptador. Si los apuntes dan tres razones, "Justifica la importancia de la fotosíntesis" pasa a "Escribe tres razones por las que la fotosíntesis es importante para los seres vivos". Si el adaptador no tiene los apuntes, convierte la búsqueda en un paso: "Busca en tus apuntes las razones que da el tema sobre la importancia de la fotosíntesis. Escribe una frase por cada una".
+Los verbos abiertos ("justifica", "analiza", "valora", "comenta") se convierten en una acción concreta con un número fijo de cosas que escribir. El número sale del material de clase, nunca lo inventa el adaptador. Si los apuntes dan tres razones, "Justifica la importancia de la fotosíntesis" pasa a "Escribe tres razones por las que la fotosíntesis es importante para los seres vivos". Si el adaptador no tiene los apuntes, convierte la búsqueda en un paso: "Busca en tus apuntes las razones que da el tema sobre la importancia de la fotosíntesis. Escribe una frase por cada una".
 
 No se escribe "al menos": en la práctica el estudiante hace el número que se le pide, así que ese número es el nivel que se exige.
 
@@ -53,12 +53,12 @@ Tres verbos tienen una forma concreta (decisión de la PM al escribir la ficha d
 
 El último paso del enunciado dice cuándo se ha terminado: "Con eso, has terminado" (P-10).
 
-Si no hay nada que contar (ni en el enunciado ni en los apuntes), en lugar de un número se da una estructura con partes con nombre. El estudiante termina cuando ha escrito todas las partes. "Escribe una redacción sobre tu verano" pasa a "Escribe tres frases: dónde estuviste, qué hiciste y qué es lo que más te gustó". Las preguntas concretas funcionan mejor que las generales (IDEA-04). Esta parte es una decisión de diseño provisional, pendiente de validar con el apoyo especializado y en el piloto.
+Si no hay nada que contar (ni en el enunciado ni en los apuntes), en lugar de un número se dice de qué tiene que hablar cada frase. El estudiante termina cuando ha escrito todas las frases. "Escribe una redacción sobre tu verano" pasa a "Escribe tres frases: dónde estuviste, qué hiciste y qué es lo que más te gustó". Las preguntas concretas funcionan mejor que las generales (IDEA-04). Esta parte es una decisión de diseño provisional, pendiente de validar con el apoyo especializado y en el piloto.
 
 - **Por qué:** sin una acción concreta, el estudiante no sabe por dónde empezar. Las familias convierten las preguntas de desarrollo en un número fijo de puntos ("causas: 5, consecuencias: 4"). Hay estudios que apuntan a que responder preguntas que piden inferir cuesta más que inferir mientras se lee (ver R-03).
 - **Fuentes:** INS-10 (observación de campo durante toda la trayectoria escolar y respuesta del profesorado a enunciados reformulados). INS-02 (familias).
 - **Confianza:** alta.
-- **Cómo se comprueba:** ningún paso contiene un verbo abierto sin concretar. Cuando la respuesta tiene varios elementos, el paso dice cuántos, si el número sale del material, pide buscarlos en los apuntes o da una estructura con partes con nombre.
+- **Cómo se comprueba:** ningún paso contiene un verbo abierto sin concretar. Cuando la respuesta tiene varias cosas que escribir, el paso dice cuántas, si el número sale del material, pide buscarlos en los apuntes o dice de qué tiene que hablar cada frase.
 
 ### R-03. Lo implícito se dice
 
@@ -88,6 +88,15 @@ Si el enunciado dice "Explica", la respuesta se redacta. No se cambia a tablas n
 - **Fuentes:** decisión de diseño de la PM al escribir la ficha del ejemplo (2026-12-10).
 - **Confianza:** baja. Decisión de diseño sin contrastar. Falta buscar literatura sobre escritura a mano en autismo.
 - **Cómo se comprueba:** revisión con LLM como juez: ¿la adaptación pide un formato de respuesta distinto del que pide el enunciado?
+
+### R-25. Lo que se entrega va dentro de cada paso
+
+No hay instrucciones generales sueltas, como "En cada paso, deja escritos tus cálculos". Lo que hay que entregar va dentro de cada paso: "Calcula cuánto tarda Ana. Escribe la operación y el resultado." En el system prompt va como un punto de la regla 2.
+
+- **Por qué:** los pasos se ven de uno en uno. Una instrucción general obliga a recordarla en cada paso, y es fácil que se pierda.
+- **Fuentes:** decisión de diseño de la PM (2026-12-11).
+- **Confianza:** baja. Decisión de diseño sin contrastar.
+- **Cómo se comprueba:** revisión con LLM como juez: ¿hay alguna instrucción que no esté dentro de un paso?
 
 ---
 
@@ -151,7 +160,7 @@ Sin dobles negaciones ni oraciones metidas dentro de otras. Voz activa y tiempos
 
 No se remite a otro paso por su número ("los problemas del paso 1") ni se escribe "lo de antes". Se nombra otra vez lo que se quiere decir.
 
-- **Por qué:** los pasos se ven de uno en uno, y al cambiar de pregunta la anterior se aparta (P-02). Un número de paso obliga a recordar o a volver atrás, y se confunde entre preguntas.
+- **Por qué:** los pasos se ven de uno en uno, y al cambiar de parte la anterior se aparta (P-02). Un número de paso obliga a recordar o a volver atrás, y se confunde entre preguntas.
 - **Fuentes:** decisión de diseño de la PM al escribir la ficha del ejemplo (2026-12-10).
 - **Confianza:** baja. Decisión de diseño sin contrastar.
 - **Cómo se comprueba:** regla automática: ningún paso contiene "paso" seguido de un número ni "lo de antes".
@@ -171,12 +180,12 @@ Antes del primer paso, la pantalla dice cuántos pasos hay. El número lo cuenta
 
 ### R-12. Siempre la misma forma
 
-La ficha tiene siempre la misma estructura: preguntas con bloques de contexto y de pasos, en el orden en que se leen. Dentro de una pregunta, los bloques se suman y no desaparecen. La frase para empezar y la pista son opcionales desde el system prompt 0.4 (R-14 y R-15), pero cuando aparecen van siempre en el mismo sitio. Mismo tipo de contenido, misma forma.
+La ficha tiene siempre la misma estructura: partes con elementos de contexto y de pasos, en el orden en que se leen. Dentro de una parte, los elementos se suman y no desaparecen. La frase para empezar y la pista son opcionales desde el system prompt 0.4 (R-14 y R-15), pero cuando aparecen van siempre en el mismo sitio. Mismo tipo de contenido, misma forma.
 
 - **Por qué:** contenedor predecible con contenido que cambia (INS-12). Los apoyos visuales que muestran expectativas y secuencias son práctica basada en evidencia.
 - **Fuentes:** INS-12. Steinbrenner et al. (2020), apoyos visuales.
 - **Confianza:** alta.
-- **Cómo se comprueba:** regla automática sobre la estructura de salida: el JSON tiene las casillas y los tipos de bloque del formato. Hasta el system prompt 0.3 se comprobaba que todos los pasos tuvieran tres partes. En el proyecto 1, esa eval se sustituyó por la alarma de R-22 (decisión de la PM, 2026-12-10).
+- **Cómo se comprueba:** regla automática sobre la estructura de salida: el JSON tiene las casillas y los tipos de elemento del formato. Hasta el system prompt 0.3 se comprobaba que todos los pasos tuvieran tres campos. En el proyecto 1, esa eval se sustituyó por la alarma de R-22 (decisión de la PM, 2026-12-10).
 
 ### R-13. Lo que se pide, marcado
 
@@ -185,7 +194,7 @@ En cada instrucción se marca lo que hay que entregar (por ejemplo, en negrita: 
 - **Por qué:** las profesionales de apoyo especializado en autismo marcan en negrita lo que se pregunta.
 - **Fuentes:** INS-02 e INS-10 (apoyo especializado). Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
 - **Confianza:** alta. Coinciden la literatura y la observación de campo.
-- **Cómo se comprueba:** cada instrucción tiene marcado el elemento que se entrega.
+- **Cómo se comprueba:** cada instrucción tiene marcado lo que se entrega.
 
 ---
 
@@ -206,7 +215,7 @@ Desde el system prompt 0.4, la pista es opcional: solo va cuando hace falta. Si 
 
 La pista orienta (dónde mirar, qué buscar) pero no resuelve. Si el enunciado no se apoya en ningún material, la pista da preguntas concretas que guían la respuesta.
 
-La pista no repite lo que ya dice la instrucción. Si la instrucción ya da las partes de la respuesta (por R-02), la pista baja un nivel y da una pregunta más concreta para la primera parte. Por ejemplo, para "Escribe una redacción sobre tu verano", la instrucción ya dice "Escribe tres frases: dónde estuviste, qué hiciste y qué es lo que más te gustó", y la pista dice: "Piensa en un sitio concreto: ¿una playa, un pueblo, tu casa?".
+La pista no repite lo que ya dice la instrucción. Si la instrucción ya dice de qué tiene que hablar cada frase (por R-02), la pista baja un nivel y da una pregunta más concreta para la primera parte. Por ejemplo, para "Escribe una redacción sobre tu verano", la instrucción ya dice "Escribe tres frases: dónde estuviste, qué hiciste y qué es lo que más te gustó", y la pista dice: "Piensa en un sitio concreto: ¿una playa, un pueblo, tu casa?".
 
 La pista tampoco dice qué operación hay que hacer. En un problema de cromos, "Suma 24 + 12" resuelve el paso. "Fíjate en cuántos cromos tenía al principio y cuántos le dieron" orienta.
 
@@ -231,11 +240,11 @@ El adaptado pone en un bloque aparte, "Lo que dice el enunciado", todo lo que tr
 - Matemáticas: lo que escribió el alumno, (x + 3)² = x² + 9, y que se puede usar un número, por ejemplo x = 2.
 - Lengua: las palabras del grupo A y las del grupo B.
 
-Un elemento por línea, en lista, y sin pronombres: "Las dos bolsas se meten en una piscina", no "Las dos se meten" (R-09). Si el enunciado no trae nada (por ejemplo, una redacción sobre tu verano), el bloque va vacío y la pantalla no lo enseña.
+Un dato por línea, en lista, y sin pronombres: "Las dos bolsas se meten en una piscina", no "Las dos se meten" (R-09). Si el enunciado no trae nada (por ejemplo, una redacción sobre tu verano), el bloque va vacío y la pantalla no lo enseña.
 
 La lista solo se escribe cuando los datos están mezclados en un texto largo. Si el enunciado es corto y los datos ya se ven en él (por ejemplo, "Calcula el área de un rectángulo de 8 cm de largo y 5 cm de ancho"), la lista también va vacía y la pantalla no enseña el bloque, ni siquiera el título. Un título sin nada debajo puede hacer pensar que algo ha fallado, y repetir lo que ya está claro es añadir texto (INS-01, R-20). Decisión de la PM, 2026-12-01.
 
-Un párrafo que da contexto no es una lista de datos. En el ejemplo del system prompt (Revolución Industrial), el párrafo inicial va como bloque de contexto, delante de la pregunta que lo necesita, y las respuestas salen de los apuntes. Desde el system prompt 0.4, la casilla se llama `datos` y solo se usa en problemas con datos mezclados en un texto largo. Decisión de la PM, 2026-12-10.
+Un párrafo que da contexto no es una lista de datos. En el ejemplo del system prompt (Revolución Industrial), el párrafo inicial va como elemento de contexto, delante de la pregunta que lo necesita, y las respuestas salen de los apuntes. Desde el system prompt 0.4, la casilla se llama `datos` y solo se usa en problemas con datos mezclados en un texto largo. Decisión de la PM, 2026-12-10.
 
 El nombre del bloque es provisional: es más literal que "Lo que te da", que puede entenderse como entregar algo físico. Se valida con el apoyo especializado y en el piloto.
 
@@ -305,7 +314,7 @@ Si el enunciado nombra algo que no está escrito en él (por ejemplo, lo visto e
 
 ## Lo que todavía no sabemos
 
-- **Estructura con partes con nombre (R-02) y nombre del bloque "Lo que dice el enunciado" (R-16).** Son decisiones provisionales. Se validan con el apoyo especializado y en el piloto.
+- **Decir de qué tiene que hablar cada frase (R-02) y nombre del bloque "Lo que dice el enunciado" (R-16).** Son decisiones provisionales. Se validan con el apoyo especializado y en el piloto.
 - **Dibujar como acción (R-19).** En la observación de campo (U01), lo que bloquea no es dibujar sino que se exija un dibujo exacto. Falta contrastarlo con la literatura y con el apoyo especializado.
 - **Número de razones en las preguntas de opinión (R-04).** Se piden dos como punto de partida. Hay que preguntar a profesionales de apoyo especializado en autismo y pedagogía terapéutica si es lo adecuado, y comprobar en el piloto si se queda corto o pide demasiado.
 - **Reglas pendientes de validar (R-17 y R-18).** Hay que comprobar dos cosas. Primero, en los criterios de evaluación del currículo oficial de cada etapa: ¿interpretar los datos escondidos en palabras o distinguir los datos que sobran forma parte de lo que se evalúa? Después, con profesionales de apoyo especializado en autismo y pedagogía terapéutica: ¿señalar esos datos con una pista ayuda sin bajar el nivel? Hasta entonces, las dos reglas mantienen confianza media.
