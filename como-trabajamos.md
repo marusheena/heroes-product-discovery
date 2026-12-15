@@ -1,6 +1,6 @@
 ---
 estado: borrador
-ultima_revision: 2026-12-04
+ultima_revision: 2026-12-15
 responsable: Maruxa Moreira (PM)
 ---
 
@@ -30,6 +30,26 @@ El adaptador de enunciados es la excepción consciente: avanza antes como protot
 | Spec | Un agente, a partir del PRD aprobado |
 | Plan técnico | La PM decide, con revisión técnica externa antes de aprobarlo |
 | Tareas y código | Un agente, a partir del plan aprobado |
+
+## Cómo se trabaja con la IA
+
+Hay dos tipos de agente, y cada uno tiene su papel:
+
+- **El que ayuda a construir HEROES.** Un agente de código (Claude Code) redacta, busca y verifica fuentes y propone cada cambio en una pull request. La PM la revisa y la aprueba antes de que entre (nivel B, más abajo).
+- **El que estará dentro de HEROES.** El producto usa un modelo de lenguaje, pero la estructura no la decide el modelo. El formato de la respuesta, el orden en que aparece cada paso en la pantalla y las reglas los fija la PM; el modelo solo rellena el contenido. Así el estudiante recibe siempre lo mismo, de la misma forma, y nada le pilla por sorpresa.
+
+## Cómo se comprueba que funciona
+
+El plan para el prototipo del adaptador de enunciados:
+
+- **Casos de prueba** con enunciados inventados o públicos, nunca material real del alumnado.
+- **Dos tipos de evals.** Unas se comprueban sin interpretar, como que la versión adaptada no sea mucho más larga que el original. Otras las hace un modelo que juzga, como que no falte ninguna parte del enunciado ("adaptar sin recortar").
+- **Antes de fiarse del juez, se pone a prueba.** Se le pasan adaptaciones estropeadas a propósito, por ejemplo sin un apartado. Si no las detecta, su visto bueno no vale.
+- **Los fallos se leen y se agrupan** antes de cambiar el prompt, y se dejan de añadir casos cuando ya no aparecen fallos nuevos.
+
+## Cómo entra lo que se aprende
+
+El discovery no se cierra. Cada lectura, libro o vídeo que aporta algo pasa por el mismo filtro: se busca la fuente original, se verifica y, si sirve, entra como ficha de evidencia, con su fiabilidad. Las observaciones del día a día entran en el insight que corresponde, con un código y sin datos que identifiquen a nadie. Lo que no se puede verificar se queda fuera o se marca como pendiente.
 
 ## Nivel de supervisión B
 
