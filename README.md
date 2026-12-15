@@ -54,9 +54,11 @@ Además:
 
 ## Estado
 
+HEROES se construye por capas. Cada capa es una de las cosas que hace HEROES, y se diseña, se prueba y se mide por separado.
+
 - **Discovery:** terminado, y abierto a nuevas fuentes.
-- **Prototipo del adaptador de enunciados:** en construcción. Tiene su especificación, su system prompt, los casos de prueba y las evals diseñadas.
-- **Siguiente:** probar el prototipo y escribir el PRD del planificador de evaluación, la primera iniciativa del producto.
+- **Capa 1, adaptador de enunciados:** prototipo en construcción. Tiene su especificación, su system prompt, los casos de prueba y las evals diseñadas.
+- **Siguientes capas:** el planificador de evaluación (la primera iniciativa del producto), el adaptador de apuntes y el acompañamiento de trabajos de principio a fin.
 
 ## Privacidad
 
