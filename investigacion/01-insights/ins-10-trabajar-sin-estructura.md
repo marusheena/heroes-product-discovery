@@ -3,7 +3,7 @@ id: INS-10
 titulo: Sin una estructura clara, el trabajo no arranca o se desordena
 estado: borrador
 confianza: alta
-ultima_revision: 2026-12-04
+ultima_revision: 2026-12-15
 relacionados: [INS-01, INS-02, INS-11]
 ---
 
@@ -20,6 +20,7 @@ Los trabajos largos y los exámenes de desarrollo pesan mucho en la nota. Un enu
 ## Qué hemos observado
 
 - **Observación de campo (U01), en todas las etapas que ha cursado.** La falta de estructura en tareas, trabajos y exámenes ha sido una barrera constante. Los trabajos se han hecho siempre con la familia al lado. La vez que el estudiante trabajó solo, empezó por el medio, pasó al final y volvió al principio, y el resultado quedó desordenado. No sabemos si siguió alguna lógica propia.
+- **Observación de campo (U01): buscar, resumir y llevar al trabajo.** Además de ordenar las partes, cuesta saber qué información buscar, dónde y cómo, resumir lo que se encuentra y decidir qué entra en el trabajo. Un trabajo hecho sin apoyo salió en un orden que el profesorado leyó como desorganizado, aunque para el estudiante probablemente tenía sentido.
 - **Exámenes.** Al revisar exámenes, la PM ha propuesto al profesorado otra forma de redactar los enunciados, más concreta. Con la nueva versión, el estudiante sí comprendía qué se le pedía y resolvía el ejercicio, y el propio profesorado lo reconocía.
 - **Apoyo especializado.** Las profesionales de apoyo especializado en autismo de la investigación adaptan los exámenes: reformulan las preguntas para que se entiendan, amplían el espacio para responder y marcan en negrita lo que se pregunta. Hoy es un trabajo que se hace después; lo ideal sería que el enunciado naciera ya claro desde el profesorado.
 - **Guiones de trabajos largos.** Hay guiones muy completos que reúnen decenas de apartados visibles a la vez, con los criterios de evaluación junto a cada uno y las indicaciones al final. Para la mayoría del alumnado son una buena guía. Para un estudiante autista, la cantidad, la mezcla de tipos de información y la falta de un orden de trabajo pueden bloquearlo.

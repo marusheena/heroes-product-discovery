@@ -99,3 +99,14 @@ Este archivo recoge las decisiones que afectan a todo el producto. Aquí se publ
   - Un repositorio aparte, sin historial, protege lo que no se publica: el system prompt del adaptador, el trabajo en curso y los detalles de la observación de campo.
 - **Revisión de privacidad:** hecha por bloques entre el 2026-12-03 y el 2026-12-04, con aprobación de la PM en cada uno. Se ha revisado archivo por archivo lo que se publica. No hay nombres, centros, cursos, asignaturas concretas ni datos de salud, y los detalles de U01 que podían identificarle están quitados. En todo el historial de este repositorio no aparece ningún nombre real.
 - **Estado:** vigente
+
+## DEC-16. HEROES no usa prácticas para quitar o corregir conductas
+
+- **Fecha:** 2026-12-09
+- **Decisión:** HEROES no usa prácticas cuyo objetivo es quitar, reducir o corregir conductas del estudiante, aunque tengan respaldo científico: extinción, refuerzo diferencial, interrumpir y redirigir estereotipias, aprendizaje sin error como norma, ni sistemas de fichas o recompensas externas. Tampoco pide al estudiante que deje de moverse, que mire a la pantalla ni que cambie su forma de regularse, y no mide la atención por el movimiento. HEROES acompaña la función ejecutiva: anticipa, divide en pasos, da la ayuda justa y la retira poco a poco.
+- **Por qué:**
+  - Muchas personas autistas critican estas prácticas, sobre todo cuando se trata de quitar estereotipias, que a menudo sirven para regularse y concentrarse (capítulos 4, 8 y 15 del libro, EV-51; reel de Doble Equipo y observación de campo de U01).
+  - Que una práctica tenga evidencia no la hace adecuada para HEROES: la revisión del NCAEP las incluye, pero mide si cambian una conducta, no si respetan a la persona (EV-55).
+  - El error forma parte de aprender, y la motivación viene de ver el propio progreso, no de premios de la herramienta (IDEA-10).
+- **Lo que sí se usa de la misma revisión (EV-55):** apoyos visuales, análisis de tareas, ayudas graduadas que se retiran, intervenciones antes de que surja el bloqueo y empezar por una tarea fácil.
+- **Estado:** vigente
