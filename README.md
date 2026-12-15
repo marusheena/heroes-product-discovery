@@ -54,7 +54,7 @@ Además:
 
 ## Estado
 
-HEROES se construye por capas. Cada capa es una de las cosas que hace HEROES, y se diseña, se prueba y se mide por separado.
+HEROES se construye por capas. Cada capa es una funcionalidad del producto con su propio PRD, su spec y sus evals, y se diseña, se prueba y se mide por separado.
 
 - **Discovery:** terminado, y abierto a nuevas fuentes.
 - **Capa 1, adaptador de enunciados:** prototipo en construcción. Tiene su especificación, su system prompt, los casos de prueba y las evals diseñadas.
