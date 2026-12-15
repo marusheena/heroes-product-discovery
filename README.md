@@ -17,7 +17,8 @@ Este repositorio publica el discovery de HEROES: la investigación con la que se
 | `investigacion/01-insights/` | 15 insights: patrones que se repiten en el aprendizaje del alumnado autista, cada uno con lo observado, lo que dice la investigación, su implicación para el producto y su nivel de confianza. |
 | `investigacion/02-evidencia/` | Una ficha por estudio o fuente externa: qué demuestra, sus límites, cómo se usa en HEROES y su fiabilidad. |
 | `investigacion/02-evidencia/informes/` | Informes de investigación que sirven de mapa de fuentes. No son evidencia por sí mismos. |
-| `principios/adaptacion-de-enunciados.md` | 21 reglas para adaptar el enunciado de una tarea o un ejercicio a un formato claro y literal, sin bajar el nivel. Cada regla dice qué hacer, por qué, en qué se apoya, con qué confianza y cómo se comprueba. Las puede usar ya el profesorado o una familia, sin esperar a HEROES. |
+| `principios/adaptacion-de-enunciados.md` | 25 reglas para adaptar el enunciado de una tarea o un ejercicio a un formato claro y literal, sin bajar el nivel. Cada regla dice qué hacer, por qué, en qué se apoya, con qué confianza y cómo se comprueba. Las puede usar ya el profesorado o una familia, sin esperar a HEROES. |
+| `principios/interaccion.md` | 10 principios de cómo se comporta y cómo habla HEROES: qué aparece en la pantalla, cómo se dirige al estudiante y cuándo toma la iniciativa. |
 
 ### Cómo se trabaja
 
@@ -45,11 +46,17 @@ Un ejemplo con el lenguaje figurado:
 
 Además:
 
-- **Códigos.** `INS-XX` es un insight, `EV-XX` una ficha de evidencia, `R-XX` una regla de adaptación de enunciados e `IDEA-XX` una idea del backlog del producto.
+- **Códigos.** `INS-XX` es un insight, `EV-XX` una ficha de evidencia, `R-XX` una regla de adaptación de enunciados, `P-XX` un principio de interacción e `IDEA-XX` una idea del backlog del producto.
 - **Dato, inferencia e hipótesis.** Cada documento separa lo que dice una fuente (dato), lo que deducimos para HEROES (inferencia) y lo que observamos pero aún no podemos demostrar (hipótesis).
 - **Confianza de un insight:** alta si coinciden la investigación propia y la literatura; media si solo hay una de las dos o es la observación de un solo caso; baja si es una idea sin contrastar.
 - **Fiabilidad de una fuente:** alta para metaanálisis, revisiones sistemáticas y ensayos controlados; media para estudios con revisión por pares pero muestra pequeña; baja para guías, divulgación o prensa.
 - **Los cambios se registran.** Cuando un insight cambia, se indica qué decía antes y por qué cambió.
+
+## Estado
+
+- **Discovery:** terminado, y abierto a nuevas fuentes.
+- **Prototipo del adaptador de enunciados:** en construcción. Tiene su especificación, su system prompt, los casos de prueba y las evals diseñadas.
+- **Siguiente:** probar el prototipo y escribir el PRD del planificador de evaluación, la primera iniciativa del producto.
 
 ## Privacidad
 
