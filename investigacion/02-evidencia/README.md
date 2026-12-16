@@ -1,6 +1,6 @@
 ---
 estado: borrador
-ultima_revision: 2026-12-04
+ultima_revision: 2026-12-16
 responsable: Maruxa Moreira (PM)
 ---
 
@@ -71,6 +71,20 @@ Las fichas se añaden por tandas. Todas las fuentes que citan los insights tiene
 | EV-53 | Clayton et al. (2026). Autoestima en adolescentes autistas | Metaanálisis | Alta | IDEA-10 |
 | EV-54 | Luke et al. (2012). Dificultades para tomar decisiones | Estudio observacional | Media | INS-12 |
 | EV-55 | Hume et al. (2021). Prácticas basadas en evidencia (NCAEP) | Revisión sistemática | Alta | IDEA-07, INS-12 |
+| EV-56 | Tirado y Saldaña (2016). Inferir al leer frente a responder preguntas inferenciales | Estudio experimental | Media | R-03, R-04 |
+| EV-57 | Micai et al. (2017). Estrategias de lectura ante preguntas inferenciales | Estudio experimental | Media | R-03 |
+| EV-58 | Rum et al. (2026). Matices de la doble empatía | Estudio experimental | Media (baja hasta leer el original) | R-03 |
+| EV-59 | Brown, Oram-Cardy y Johnson (2013). Comprensión lectora en autismo | Metaanálisis | Alta | R-04, R-08 |
+| EV-60 | Yaneva y Evans (2015). Seis predictores de comprensión de texto | Estudio experimental | Media | R-05, R-06, R-07 |
+| EV-61 | Barbu, Martín-Valdivia y Ureña-López (2013). Open Book, descripción de la herramienta | Guía o divulgación | Baja | R-07 |
+| EV-62 | Root, Ingelin y Cox (2021). Problemas de matemáticas y alumnado autista | Revisión sistemática | Alta | R-15, R-16 |
+| EV-63 | Kalandadze et al. (2018). Lenguaje figurado en autismo | Metaanálisis | Alta | R-07 |
+| EV-64 | CERMI (2026). Manifiesto por una IA con enfoque social | Guía o divulgación | Baja | IDEA-08 |
+| EV-65 | Morin (2024). Preguntas para después del colegio | Guía o divulgación | Baja | IDEA-04 |
+| EV-66 | Huryn y Varma (2026). Agentes de IA proactivos | Guía o divulgación | Baja | P-07, P-08, P-09 |
+| EV-67 | Huryn (2026). Agentes de Claude dentro de un producto | Guía o divulgación | Baja | P-08 |
+| EV-68 | Doble Equipo (2026). La regla de las 5 C | Guía o divulgación | Baja | IDEA-08 |
+| EV-69 | Norris y Maras (2022). Preguntas con apoyo para recordar en entrevistas | Estudio observacional | Media | IDEA-04 |
 
 ## Informes de investigación
 
