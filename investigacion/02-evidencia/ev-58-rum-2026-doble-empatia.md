@@ -43,7 +43,7 @@ Cada persona ve dos vídeos en los que alguien cuenta una historia emocional de 
 
 ## Implicación para HEROES
 
-**Inferencia:** R-03 ya lo cita solo para la parte que respalda (PR #126): las personas autistas no entienden peor las emociones ajenas, y los malentendidos van en las dos direcciones. Para HEROES, esto apoya no tratar las preguntas sobre emociones como un déficit del estudiante, sino como un problema de lo que el enunciado deja sin decir.
+**Inferencia:** R-03 lo cita solo para la parte que respalda: las personas autistas no entienden peor las emociones ajenas, y los malentendidos van en las dos direcciones. Para HEROES, esto apoya no tratar las preguntas sobre emociones como un déficit del estudiante, sino como un problema de lo que el enunciado deja sin decir.
 
 ## Fiabilidad
 

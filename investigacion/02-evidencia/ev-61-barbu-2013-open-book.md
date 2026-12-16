@@ -39,7 +39,7 @@ Artículo técnico de la Universidad de Jaén, dentro del proyecto europeo FIRST
 - R-08 ("Open Book sustituye palabras raras y polisémicas"): **este artículo no lo dice**. La descripción de esa función está en EV-04.
 - R-09 ("Open Book desarrolla siglas y resuelve a qué se refieren los pronombres"): **este artículo no lo respalda**. Solo menciona un servicio de pronombres sin detalles y no habla de siglas. La fuente buena es EV-04.
 
-**Propuesta:** R-08 y R-09 ya citan EV-04 (PR #124). Falta quitar Barbu et al. (2013) de esas dos reglas y dejarlo solo en R-07.
+**Aplicado (2026-12-16):** R-08 y R-09 ya no citan Barbu et al. (2013); se apoyan en EV-04. Solo lo cita R-07.
 
 ## Fiabilidad
 
