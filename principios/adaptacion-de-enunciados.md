@@ -1,6 +1,6 @@
 ---
 estado: borrador
-ultima_revision: 2026-12-11
+ultima_revision: 2026-12-16
 responsable: Maruxa Moreira (PM)
 relacionados: [INS-01, INS-02, INS-10, INS-12]
 ---
@@ -35,7 +35,7 @@ La versión adaptada no tarda mucho más en leerse que el original. Cada frase q
 Un enunciado que pide varias cosas ("explica, compara y justifica") se divide en tantos pasos como acciones pide, en el orden en que hay que hacerlas.
 
 - **Por qué:** dividir una tarea compleja en pasos pequeños y ordenados (análisis de tareas) es una práctica basada en evidencia en autismo. Separar cada instrucción es también una pauta de accesibilidad cognitiva.
-- **Fuentes:** Steinbrenner et al. (2020), revisión de 972 estudios: el análisis de tareas es una de las 28 prácticas basadas en evidencia. W3C, patrón "Separate Each Instruction". INS-10.
+- **Fuentes:** EV-43 (Steinbrenner et al., 2020), revisión de 972 estudios: el análisis de tareas es una de las 28 prácticas basadas en evidencia. W3C, patrón "Separate Each Instruction". INS-10.
 - **Confianza:** alta.
 - **Cómo se comprueba:** el número de pasos coincide con el número de acciones del enunciado original.
 
@@ -64,8 +64,8 @@ Si no hay nada que contar (ni en el enunciado ni en los apuntes), en lugar de un
 
 Lo que el enunciado da por sobreentendido (que hay que usar el tema 3, que la respuesta va en una tabla, que hay que dar un ejemplo) se escribe. Solo lo que se deduce del enunciado: los puntos de una estructura salen del enunciado, nunca de la respuesta modelo.
 
-- **Por qué:** lo implícito obliga a inferir. En tres experimentos, lectores autistas generaban inferencias sobre la emoción de un personaje mientras leían, pero lo hacían peor que otros grupos cuando se les preguntaba de forma explícita por ella (Tirado et al., 2016). Otro estudio del mismo equipo, con seguimiento de la mirada, encontró la misma precisión en preguntas inferenciales que en el grupo de comparación, aunque con otra estrategia de lectura (Micai et al., 2017). La evidencia es mixta y se centra en emociones.
-- **Fuentes:** W3C, patrón "Explain Implied Content". Tirado et al. (2016). Micai et al. (2017). Rum et al. (2026), citado en la ficha del ejemplo: lo que cuesta no es entender las emociones, sino integrar el contexto que no se dice.
+- **Por qué:** lo implícito obliga a inferir. En tres experimentos, lectores autistas generaban inferencias sobre la emoción de un personaje mientras leían, pero lo hacían peor que otros grupos cuando se les preguntaba de forma explícita por ella (Tirado y Saldaña, 2016). Otro estudio del mismo equipo, con seguimiento de la mirada, encontró la misma precisión en preguntas inferenciales que en el grupo de comparación, aunque con otra estrategia de lectura (Micai et al., 2017). La evidencia es mixta y se centra en emociones.
+- **Fuentes:** W3C, patrón "Explain Implied Content". EV-56 (Tirado y Saldaña, 2016). EV-57 (Micai et al., 2017). EV-58 (Rum et al., 2026), solo para una parte: las personas autistas no entienden peor las emociones ajenas, y los malentendidos van en las dos direcciones. Lo que cuesta, integrar el contexto que no se dice, lo sostienen EV-56 y EV-57.
 - **Confianza:** media.
 - **Cómo se comprueba:** revisión con LLM como juez: ¿hay algo que haya que saber para hacer el paso y que no está escrito?
 
@@ -76,7 +76,7 @@ Las preguntas sobre intenciones, emociones u opiniones ("¿qué opinas?", "¿por
 Si la pregunta da dos opciones, el paso pide elegir una: una elección cerrada genera menos incertidumbre que una opinión abierta (P-03). Y dice que vale cualquiera de las opciones si se apoya con lo que pide el enunciado: "Vale cualquiera de las dos si la apoyas con hechos". Decisión de la PM, 2026-12-10, a partir del informe sobre la opinión.
 
 - **Por qué:** un meta-análisis de 36 estudios encontró que las personas autistas comprenden peor los textos con mucho contenido social que los que tienen poco.
-- **Fuentes:** Brown et al. (2013). Tirado et al. (2016), preguntas sobre emociones. Análisis propio de libros de texto.
+- **Fuentes:** EV-59 (Brown et al., 2013). EV-56 (Tirado y Saldaña, 2016), preguntas sobre emociones. Análisis propio de libros de texto.
 - **Confianza:** media. La evidencia es sobre comprensión de textos, no sobre enunciados. Cuando el enunciado no da la estructura, no hay material del que sacar el número de razones, así que se piden dos. Es un punto de partida, pendiente de validar con profesionales de apoyo especializado en autismo y pedagogía terapéutica y de ajustar con lo que se mida en el piloto.
 - **Cómo se comprueba:** si el enunciado pide opinión o interpretación, el paso da la estructura de la respuesta: "una frase con tu opinión y dos razones", si el enunciado no dice otra cosa. Si la pregunta da dos opciones, el paso pide elegir una y dice que vale cualquiera si se apoya. Si el enunciado da la estructura (por ejemplo, "argumenta con dos ejemplos"), el paso sigue la del enunciado, igual que con los números en R-02.
 
@@ -105,7 +105,7 @@ No hay instrucciones generales sueltas, como "En cada paso, deja escritos tus c�
 ### R-05. Frases cortas, de menos de 15 palabras
 
 - **Por qué:** el número de palabras por frase fue el mejor predictor de comprensión de texto en adultos autistas. Open Book divide las frases largas o con varias oraciones coordinadas en frases de menos de 15 palabras.
-- **Fuentes:** Yaneva y Evans (2015), 20 adultos autistas y 16 textos. Cerga-Pashoja et al. (2019). Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
+- **Fuentes:** EV-60 (Yaneva y Evans, 2015), 20 adultos autistas y 16 textos. EV-04 (Cerga-Pashoja et al., 2019). Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
 - **Confianza:** alta. Coinciden la literatura y la observación de campo.
 - **Cómo se comprueba:** regla automática: ninguna frase de las instrucciones pasa de 15 palabras. Las citas literales del enunciado original quedan fuera de la cuenta.
 
@@ -114,7 +114,7 @@ No hay instrucciones generales sueltas, como "En cada paso, deja escritos tus c�
 Poco texto antes del verbo principal: "Escribe dos razones…", no "Teniendo en cuenta lo visto en el tema, escribe…".
 
 - **Por qué:** el número medio de palabras antes del verbo principal fue uno de los seis predictores de comprensión.
-- **Fuentes:** Yaneva y Evans (2015).
+- **Fuentes:** EV-60 (Yaneva y Evans, 2015).
 - **Confianza:** media.
 - **Cómo se comprueba:** regla automática: cada instrucción empieza por un verbo, o el verbo aparece en las primeras cuatro palabras.
 
@@ -123,7 +123,7 @@ Poco texto antes del verbo principal: "Escribe dos razones…", no "Teniendo en 
 Sin metáforas, modismos, ironía ni dobles sentidos en las instrucciones. Si el enunciado original los trae porque forman parte del ejercicio (por ejemplo, analizar una metáfora), se mantienen y se explica qué hay que hacer con ellos.
 
 - **Por qué:** el índice de metáforas fue uno de los predictores más fuertes de dificultad. Un meta-análisis de 41 estudios encontró peor comprensión del lenguaje figurado en personas autistas (g = −0,57), aunque la diferencia desaparece al comparar con personas de igual nivel de lenguaje. Es decir, depende sobre todo del nivel lingüístico de cada persona.
-- **Fuentes:** Yaneva y Evans (2015). Kalandadze et al. (2018). W3C, patrón "Use Literal Language". Open Book explica modismos y metáforas (Barbu et al., 2013). INS-02: los textos simplificados con Open Book se entienden mejor (Cerga-Pashoja et al., 2019; EV-04). Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
+- **Fuentes:** EV-60 (Yaneva y Evans, 2015). EV-63 (Kalandadze et al., 2018). W3C, patrón "Use Literal Language". Open Book explica modismos y metáforas (EV-61, Barbu et al., 2013). INS-02: los textos simplificados con Open Book se entienden mejor (Cerga-Pashoja et al., 2019; EV-04). Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
 - **Confianza:** alta. Coinciden la literatura y la observación de campo.
 - **Cómo se comprueba:** revisión con LLM como juez: ¿las instrucciones contienen alguna expresión que no signifique literalmente lo que dice?
 
@@ -134,7 +134,7 @@ Las palabras poco frecuentes se cambian por otras comunes. Una palabra con vario
 Las palabras de tiempo vagas se concretan sin cambiar el sentido: "una mejora real inmediata" pasa a "mejoraron de verdad la vida de la población de aquella época" (ficha del ejemplo, 2026-12-10).
 
 - **Por qué:** el conocimiento semántico es el factor que más explica la comprensión lectora en autismo (57% de la varianza). Open Book sustituye palabras raras y polisémicas.
-- **Fuentes:** Brown et al. (2013). Barbu et al. (2013). Cerga-Pashoja et al. (2019). W3C, patrón "Use Clear Words". Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
+- **Fuentes:** EV-59 (Brown et al., 2013). EV-04 (Cerga-Pashoja et al., 2019). W3C, patrón "Use Clear Words". Observación de campo (U01): en Primaria, el orientador, parte del profesorado y la familia adaptaban así los enunciados, y los entendía.
 - **Confianza:** alta. Coinciden la literatura y la observación de campo.
 - **Cómo se comprueba:** los términos técnicos del original siguen presentes. Las palabras poco frecuentes tienen una explicación o se han sustituido. Ninguna palabra de las instrucciones admite dos lecturas en su frase.
 
@@ -143,7 +143,7 @@ Las palabras de tiempo vagas se concretan sin cambiar el sentido: "una mejora re
 Cada sigla se escribe completa la primera vez. Cada pronombre ("lo", "esto", "ella") se cambia por el nombre al que se refiere si puede haber duda.
 
 - **Por qué:** Open Book desarrolla siglas y resuelve a qué se refieren los pronombres.
-- **Fuentes:** Cerga-Pashoja et al. (2019). Barbu et al. (2013).
+- **Fuentes:** EV-04 (Cerga-Pashoja et al., 2019).
 - **Confianza:** media.
 - **Cómo se comprueba:** ninguna sigla aparece sin su forma completa; revisión con LLM como juez de pronombres ambiguos.
 
@@ -174,7 +174,7 @@ No se remite a otro paso por su número ("los problemas del paso 1") ni se escri
 Antes del primer paso, la pantalla dice cuántos pasos hay. El número lo cuenta la app a partir de los pasos que llegan, no lo escribe el modelo, para que nunca anuncie un número distinto de los pasos que enseña.
 
 - **Por qué:** lo imprevisto bloquea y lo anticipado da seguridad.
-- **Fuentes:** INS-12 (Lage et al., 2024; Jenkinson et al., 2020).
+- **Fuentes:** INS-12 (EV-29, Lage et al., 2024; EV-30, Jenkinson et al., 2020).
 - **Confianza:** alta.
 - **Cómo se comprueba:** la pantalla enseña el número de pasos antes del primero, y coincide con los pasos que hay.
 
@@ -183,7 +183,7 @@ Antes del primer paso, la pantalla dice cuántos pasos hay. El número lo cuenta
 La ficha tiene siempre la misma estructura: partes con elementos de contexto y de pasos, en el orden en que se leen. Dentro de una parte, los elementos se suman y no desaparecen. La frase para empezar y la pista son opcionales desde el system prompt 0.4 (R-14 y R-15), pero cuando aparecen van siempre en el mismo sitio. Mismo tipo de contenido, misma forma.
 
 - **Por qué:** contenedor predecible con contenido que cambia (INS-12). Los apoyos visuales que muestran expectativas y secuencias son práctica basada en evidencia.
-- **Fuentes:** INS-12. Steinbrenner et al. (2020), apoyos visuales.
+- **Fuentes:** INS-12. EV-43 (Steinbrenner et al., 2020), apoyos visuales.
 - **Confianza:** alta.
 - **Cómo se comprueba:** regla automática sobre la estructura de salida: el JSON tiene las casillas y los tipos de elemento del formato. Hasta el system prompt 0.3 se comprobaba que todos los pasos tuvieran tres campos. En el proyecto 1, esa eval se sustituyó por la alarma de R-22 (decisión de la PM, 2026-12-10).
 
@@ -205,7 +205,7 @@ En cada instrucción se marca lo que hay que entregar (por ejemplo, en negrita: 
 Un paso incluye el principio de la respuesta para completar: "La fotosíntesis es importante para los seres vivos porque…". Desde el system prompt 0.4 es opcional: solo va cuando ayuda a arrancar a escribir. En un paso como "Busca en tus apuntes cuáles eran esas condiciones" no hace falta (R-22).
 
 - **Por qué:** empezar es lo que más cuesta en 6 de 7 familias. El modelado (mostrar cómo se hace) es práctica basada en evidencia.
-- **Fuentes:** INS-01. INS-10. Steinbrenner et al. (2020), modelado.
+- **Fuentes:** INS-01. INS-10. EV-43 (Steinbrenner et al., 2020), modelado.
 - **Confianza:** alta.
 - **Cómo se comprueba:** cuando hay frase para empezar, no contiene la respuesta.
 
@@ -220,7 +220,7 @@ La pista no repite lo que ya dice la instrucción. Si la instrucción ya dice de
 La pista tampoco dice qué operación hay que hacer. En un problema de cromos, "Suma 24 + 12" resuelve el paso. "Fíjate en cuántos cromos tenía al principio y cuántos le dieron" orienta.
 
 - **Por qué:** enseñar, no hacerlo por el estudiante. Las ayudas graduadas (de la menor a la mayor) son práctica basada en evidencia, también en problemas de matemáticas con alumnado autista.
-- **Fuentes:** INS-10. Steinbrenner et al. (2020), prompting. Root et al. (2021), 20 estudios. Observación de campo (U01): en la infancia, las preguntas concretas ("¿qué es lo que más te gustó?") funcionaban donde las abiertas ("¿qué tal en el colegio?") no.
+- **Fuentes:** INS-10. EV-43 (Steinbrenner et al., 2020), prompting. EV-62 (Root et al., 2021), 20 estudios. Observación de campo (U01): en la infancia, las preguntas concretas ("¿qué es lo que más te gustó?") funcionaban donde las abiertas ("¿qué tal en el colegio?") no.
 - **Confianza:** alta.
 - **Cómo se comprueba:** revisión con LLM como juez: ¿la pista contiene la respuesta o parte de ella? ¿Dice qué operación hay que hacer? ¿Repite lo que ya dice la instrucción? Las tres deben ser que no.
 
@@ -249,7 +249,7 @@ Un párrafo que da contexto no es una lista de datos. En el ejemplo del system p
 El nombre del bloque es provisional: es más literal que "Lo que te da", que puede entenderse como entregar algo físico. Se valida con el apoyo especializado y en el piloto.
 
 - **Por qué:** la instrucción basada en esquemas (identificar el tipo de problema y organizar sus datos) y los organizadores gráficos son prácticas con evidencia para enseñar problemas verbales de matemáticas a alumnado autista. En la observación de campo, decir "tienes estos datos y necesito saber esto" basta para que el estudiante lo resuelva.
-- **Fuentes:** Root et al. (2021). Observación de campo (U01).
+- **Fuentes:** EV-62 (Root et al., 2021). Observación de campo (U01).
 - **Confianza:** alta en problemas con datos. Media en el resto de asignaturas: es una extensión de diseño, sin evidencia específica fuera de matemáticas.
 - **Cómo se comprueba:** el adaptado tiene el bloque y los pasos separados, y todo lo que trae el original aparece en el bloque. La comprobación automática de los números queda para más adelante.
 
@@ -337,7 +337,7 @@ Si el enunciado nombra algo que no está escrito en él (por ejemplo, lo visto e
 - Root, J. R., Ingelin, B. y Cox, S. K. (2021). Teaching mathematical word problem solving to students with autism spectrum disorder: A best-evidence synthesis. *Education and Training in Autism and Developmental Disabilities*, 56(4), 420-436. https://commons.emich.edu/fac_sch2021/139
 - Steinbrenner, J. R. et al. (2020). *Evidence-based practices for children, youth, and young adults with autism*. National Clearinghouse on Autism Evidence and Practice, University of North Carolina. https://ncaep.fpg.unc.edu/
 - Micai, M., Joseph, H., Vulchanova, M. y Saldaña, D. (2017). Strategies of readers with autism when responding to inferential questions: An eye-movement study. *Autism Research*, 10, 888-900. https://idus.us.es/handle/11441/73551
-- Tirado, M. et al. (2016). Readers with autism can produce inferences, but they cannot answer inferential questions. *Journal of Autism and Developmental Disorders*, 46, 1025-1037. https://doi.org/10.1007/s10803-015-2648-6
+- Tirado, M. J. y Saldaña, D. (2016). Readers with autism can produce inferences, but they cannot answer inferential questions. *Journal of Autism and Developmental Disorders*, 46(3), 1025-1037. https://doi.org/10.1007/s10803-015-2648-6
 - W3C (2021). Making Content Usable for People with Cognitive and Learning Disabilities. Objetivo "Use clear and understandable content". https://www.w3.org/WAI/WCAG2/supplemental/objectives/o3-clear-content
 - Yaneva, V. y Evans, R. (2015). Six good predictors of autistic text comprehension. Proceedings of RANLP 2015, 697-706. https://aclanthology.org/R15-1089.pdf
 - INS-01, INS-02, INS-10 e INS-12, en `investigacion/01-insights/`.

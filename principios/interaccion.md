@@ -1,6 +1,6 @@
 ---
 estado: borrador
-ultima_revision: 2026-12-10
+ultima_revision: 2026-12-16
 responsable: Maruxa Moreira (PM)
 relacionados: [INS-01, INS-12, INS-14, IDEA-06, IDEA-07, IDEA-10, DEC-16, EV-51]
 ---
@@ -11,7 +11,7 @@ Principios para cualquier pantalla, mensaje o aviso de HEROES, en todas sus capa
 
 Cada principio dice qué hacer, por qué, en qué se apoya, con qué confianza y cómo se comprueba. La confianza sigue el criterio de los insights: **alta** si coinciden la investigación propia y la literatura; **media** si solo hay una de las dos, o la literatura es indirecta; **baja** si no está contrastada.
 
-Salen de leer el libro *Autismo: ¿Preparamos las aulas?* (EV-51), de las observaciones de la PM y de la guía sobre agentes proactivos de Varma y Huryn (The Product Compass, 2026-12-08). Esa guía es opinión de profesionales, sin estudios, y habla de agentes de trabajo, no de productos para estudiantes: se usa solo como marco.
+Salen de leer el libro *Autismo: ¿Preparamos las aulas?* (EV-51), de las observaciones de la PM y de la guía sobre agentes proactivos de Huryn y Varma (The Product Compass, 2026-12-08; EV-66). Esa guía es opinión de profesionales, sin estudios, y habla de agentes de trabajo, no de productos para estudiantes: se usa solo como marco.
 
 ## El principio que manda sobre todos
 
@@ -95,7 +95,7 @@ Con estudiantes y con familias, HEROES habla en positivo, sin absolutos ("nunca"
 HEROES puede tomar la iniciativa ("¿preparamos el examen del jueves?"), porque una pantalla vacía pide justo lo que cuesta: saber por dónde empezar. Pero solo a las horas que el estudiante o su familia han elegido, para que sea predecible.
 
 - **Por qué:** un mensaje que llega sin avisar es un cambio no anticipado, y lo imprevisto bloquea. La iniciativa ayuda a arrancar si llega cuando se espera.
-- **Fuentes:** INS-02. INS-12. IDEA-11. Varma y Huryn (2026), el agente que propone resuelve el problema de no saber qué pedir.
+- **Fuentes:** INS-02. INS-12. IDEA-11. EV-66 (Huryn y Varma, 2026), el agente que propone resuelve el problema de no saber qué pedir.
 - **Confianza:** media.
 - **Cómo se comprueba:** HEROES no envía ningún mensaje fuera de las franjas elegidas.
 
@@ -103,17 +103,28 @@ HEROES puede tomar la iniciativa ("¿preparamos el examen del jueves?"), porque 
 
 Si hay que cambiar el plan (un examen nuevo, un día sin fuerzas), HEROES propone el cambio, explica por qué y espera a que el estudiante o la familia lo acepten. Nunca cambia el plan por su cuenta. Es el nivel "proposal-first" de autonomía.
 
+El plan solo cambia cuando el estudiante o su familia pulsa «Sí, cámbialo» en la propuesta. El modelo puede proponer el cambio, pero no puede hacerlo: lo hace el programa al recibir ese «Sí». Así no depende de que el modelo obedezca el prompt (EV-67, guardrails en código).
+
+Cómo se cuenta el cambio importa tanto como el botón. El mensaje usa frases completas, sin estilo telegrama, y no deja piezas sueltas: qué cambia, por qué, adónde va lo que se mueve y qué sigue igual. Ejemplo, pendiente de validar:
+
+> Hola, te han puesto examen de Inglés el jueves día X. También tienes examen de Matemáticas el viernes, así que hay que reordenar el estudio para que te dé tiempo a preparar los dos.
+> Te propongo estudiar Inglés el martes, en lugar de Matemáticas como estaba previsto. Matemáticas lo estudias el miércoles y el jueves. El resto de la semana se queda como estaba.
+> ¿Hacemos el cambio?
+> **Sí, cámbialo** / **No hagas el cambio**
+
+Si pulsa «No hagas el cambio», aparece un espacio opcional: «Si quieres, cuéntame por qué», con un botón para seguir sin escribir. La decisión sigue siendo entre dos opciones cerradas (P-03). HEROES no insiste ni pide que lo justifique. Lo que escriba ("Inglés se me da muy bien") se guarda para proponer mejor la próxima vez.
+
 - **Por qué:** los cambios cuestan aunque sean pequeños, y anticiparlos y explicarlos da seguridad. Además, el plan es del estudiante.
-- **Fuentes:** INS-12. INS-14. EV-51, capítulos 1 y 4. Varma y Huryn (2026), niveles de autonomía.
+- **Fuentes:** INS-12. INS-14. EV-51, capítulos 1 y 4. EV-66 (Huryn y Varma, 2026), niveles de autonomía. EV-67 (Huryn, 2026), el clic que no puede hacer el modelo.
 - **Confianza:** media.
-- **Cómo se comprueba:** ningún cambio en el plan se guarda sin una confirmación del estudiante o de la familia.
+- **Cómo se comprueba:** ningún cambio en el plan se guarda sin que el estudiante o la familia pulse «Sí, cámbialo». En las pruebas de seguridad se intenta que el modelo cambie el plan sin ese clic y no debe poder.
 
 ### P-09. Pocos avisos
 
 HEROES avisa poco: solo lo que hace falta para el día y para lo que viene. Mejor uno a tiempo que veinte que no se leen.
 
 - **Por qué:** los avisos que se acumulan sobrecargan y acaban ignorándose. Las alarmas sueltas sirven de poco a las personas autistas si no llevan instrucciones concretas.
-- **Fuentes:** INS-01. EV-31. Varma y Huryn (2026), de una a tres notificaciones a la semana funcionan mejor que muchas al día (opinión, sin datos).
+- **Fuentes:** INS-01. EV-31. EV-66 (Huryn y Varma, 2026), como marco: un agente que avisa demasiado se acaba ignorando (opinión, sin datos).
 - **Confianza:** media.
 - **Cómo se comprueba:** se fija un máximo de avisos al día en la spec y se mide en las pruebas con usuarios.
 
@@ -122,3 +133,5 @@ HEROES avisa poco: solo lo que hace falta para el día y para lo que viene. Mejo
 - Cuántos avisos son "pocos" para cada estudiante y cada etapa.
 - Si una señal pactada funciona igual en una pantalla que en clase.
 - Si el movimiento en pantalla ayuda o molesta, y a quién. Lo dirán las pruebas con usuarios.
+- Cómo vive el alumnado autista un cambio de plan y cómo hay que contárselo para que sienta que lo tiene bajo control, sin agobiarle con texto. Se pregunta a familias y a profesionales de apoyo especializado en autismo, y se contrasta con la observación de U01.
+- Si un espacio opcional para explicar un «No» ayuda o se vive como una pregunta abierta que bloquea.

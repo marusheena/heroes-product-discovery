@@ -75,7 +75,7 @@ Si HEROES cambia de golpe, deja de ser el punto estable justo cuando más falta 
 
 ## Fuentes
 
-- American Psychiatric Association (2013). *Diagnostic and Statistical Manual of Mental Disorders* (5.ª ed.). Criterio B2 del trastorno del espectro autista.
+- EV-37. American Psychiatric Association (2013). *Diagnostic and Statistical Manual of Mental Disorders* (5.ª ed.). Criterio B2 del trastorno del espectro autista.
 - Stack, K., Symonds, J. E. y Kinsella, W. (2021). The perspectives of students with Autism Spectrum Disorder on the transition from primary to secondary school: A systematic literature review. *Research in Autism Spectrum Disorders*, 84, 101782. https://doi.org/10.1016/j.rasd.2021.101782
 - Sideropoulos, V., Palikara, O., Burchell, E., Ashworth, M. y Van Herwegen, J. (2024). Anxiety during transition from primary to secondary schools in neurodivergent children. *JCPP Advances*, e12262. https://doi.org/10.1002/jcv2.12262
 - Uljarevic, M., Richdale, A. L., Evans, D. W., Cai, R. Y. y Leekam, S. R. (2017). Interrelationship between insistence on sameness, effortful control and anxiety in adolescents and young adults with autism spectrum disorder (ASD). *Molecular Autism*, 8, 36. https://doi.org/10.1186/s13229-017-0158-4
