@@ -110,3 +110,10 @@ Este archivo recoge las decisiones que afectan a todo el producto. Aquí se publ
   - El error forma parte de aprender, y la motivación viene de ver el propio progreso, no de premios de la herramienta (IDEA-10).
 - **Lo que sí se usa de la misma revisión (EV-55):** apoyos visuales, análisis de tareas, ayudas graduadas que se retiran, intervenciones antes de que surja el bloqueo y empezar por una tarea fácil.
 - **Estado:** vigente
+
+## DEC-17. Los enunciados cedidos con permiso se pueden usar para probar chatbots
+
+- **Fecha:** 2026-12-17
+- **Decisión:** además de los enunciados inventados o públicos, se pueden usar para probar chatbots los enunciados que sus autoras o autores ceden con permiso para HEROES, siempre que no tengan ningún dato que identifique a estudiantes, centros o familias. Se revisan antes de usarlos. Por ahora no se publican en el repositorio público: el permiso es para probar HEROES, no para difundirlos.
+- **Por qué:** una profesional de apoyo especializado en autismo ha cedido, con permiso de quienes los hicieron, exámenes de Lengua e Historia en dos versiones, la original y la que ella adaptó. Son la mejor referencia disponible para comparar lo que hace HEROES con lo que hace una profesional. La revisión del 2026-12-17 no encontró datos personales.
+- **Estado:** vigente

@@ -1,6 +1,6 @@
 ---
 estado: borrador
-ultima_revision: 2026-12-16
+ultima_revision: 2026-12-17
 responsable: Maruxa Moreira (PM)
 relacionados: [INS-01, INS-02, INS-10, INS-12]
 ---
@@ -80,21 +80,24 @@ Si la pregunta da dos opciones, el paso pide elegir una: una elección cerrada g
 - **Confianza:** media. La evidencia es sobre comprensión de textos, no sobre enunciados. Cuando el enunciado no da la estructura, no hay material del que sacar el número de razones, así que se piden dos. Es un punto de partida, pendiente de validar con profesionales de apoyo especializado en autismo y pedagogía terapéutica y de ajustar con lo que se mida en el piloto.
 - **Cómo se comprueba:** si el enunciado pide opinión o interpretación, el paso da la estructura de la respuesta: "una frase con tu opinión y dos razones", si el enunciado no dice otra cosa. Si la pregunta da dos opciones, el paso pide elegir una y dice que vale cualquiera si se apoya. Si el enunciado da la estructura (por ejemplo, "argumenta con dos ejemplos"), el paso sigue la del enunciado, igual que con los números en R-02.
 
-### R-24. El formato de la respuesta lo marca el enunciado
+### R-24. El formato de la respuesta lo marca el enunciado, salvo al clasificar, relacionar o enumerar
 
-Si el enunciado dice "Explica", la respuesta se redacta. No se cambia a tablas ni casillas si el enunciado no las pide. Responder en lista puede ser una opción del perfil del estudiante (IDEA-13), no una decisión del adaptador.
+Si el enunciado dice "Explica", la respuesta se redacta. No se cambia a tablas ni casillas. Responder en lista puede ser una opción del perfil del estudiante (IDEA-13), no una decisión del adaptador.
 
-- **Por qué:** cambiar el formato puede cambiar lo que se evalúa, y algunos formatos cuestan más de escribir a mano.
-- **Fuentes:** decisión de diseño de la PM al escribir la ficha del ejemplo (2026-12-10).
-- **Confianza:** baja. Decisión de diseño sin contrastar. Falta buscar literatura sobre escritura a mano en autismo.
-- **Cómo se comprueba:** revisión con LLM como juez: ¿la adaptación pide un formato de respuesta distinto del que pide el enunciado?
+Cuando la tarea es clasificar, relacionar o enumerar, HEROES sí puede proponer una tabla, unas columnas o una lista numerada, aunque el enunciado no la pida. En el adaptador se propone directamente como un paso, porque responde de una vez y no puede esperar a que el estudiante elija. Preguntar con dos opciones cerradas (P-03) es para HEROES completo, con el perfil del estudiante (IDEA-13). Por ejemplo, para "Clasifica en diptongo, triptongo o hiato": "En tu cuaderno, haz tres columnas: diptongo, triptongo e hiato. Pon cada palabra en su columna." Esa tabla puede ser también lo que se entrega.
+
+- **Por qué:** cambiar el formato de una respuesta redactada puede cambiar lo que se evalúa. En cambio, al clasificar, relacionar o enumerar, una tabla ordena la respuesta y el profesorado la acepta: una profesional de apoyo especializado en autismo, al adaptar exámenes, convierte una clasificación en una tabla de tres columnas y unas preguntas sueltas por etapas en una tabla por etapas, y esa tabla es lo que se entrega. Lo que cuesta son las tablas con mucho texto, donde hay que meter mucho en poco espacio. Las tablas pequeñas o las columnas con elementos cortos (una palabra, un nombre, un dato) son más visuales y más legibles (observación de la PM, 2026-12-17). Dar la tabla ya hecha queda como mejora (IDEA-20).
+- **Límite:** solo para clasificar, relacionar o enumerar, y solo tablas pequeñas o columnas con elementos cortos. Si cada casilla necesitaría frases, no se propone tabla. Proponerla en otras tareas sería un paso de más (R-22).
+- **Fuentes:** decisión de diseño de la PM al escribir la ficha del ejemplo (2026-12-10) y al revisar los exámenes adaptados por una profesional de apoyo especializado en autismo, cedidos con permiso (DEC-17, 2026-12-17).
+- **Confianza:** baja. Un solo ejemplo profesional. Falta buscar literatura sobre escritura a mano en autismo.
+- **Cómo se comprueba:** revisión con LLM como juez: si el enunciado pide redactar, ¿la adaptación mantiene la respuesta redactada? Si propone una tabla, columnas o lista, ¿la tarea es clasificar, relacionar o enumerar?
 
 ### R-25. Lo que se entrega va dentro de cada paso
 
 No hay instrucciones generales sueltas, como "En cada paso, deja escritos tus cálculos". Lo que hay que entregar va dentro de cada paso: "Calcula cuánto tarda Ana. Escribe la operación y el resultado." En el system prompt va como un punto de la regla 2.
 
 - **Por qué:** los pasos se ven de uno en uno. Una instrucción general obliga a recordarla en cada paso, y es fácil que se pierda.
-- **Fuentes:** decisión de diseño de la PM (2026-12-11).
+- **Fuentes:** decisión de diseño de la PM (2026-12-11). Coincide con lo que hace una profesional de apoyo especializado en autismo en los exámenes cedidos (DEC-17): para "Explica dos tópicos literarios" deja un hueco para "Tópico 1" y otro para "Tópico 2".
 - **Confianza:** baja. Decisión de diseño sin contrastar.
 - **Cómo se comprueba:** revisión con LLM como juez: ¿hay alguna instrucción que no esté dentro de un paso?
 
