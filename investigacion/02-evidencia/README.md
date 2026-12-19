@@ -85,6 +85,7 @@ Las fichas se añaden por tandas. Todas las fuentes que citan los insights tiene
 | EV-67 | Huryn (2026). Agentes de Claude dentro de un producto | Guía o divulgación | Baja | P-08 |
 | EV-68 | Doble Equipo (2026). La regla de las 5 C | Guía o divulgación | Baja | IDEA-08 |
 | EV-69 | Norris y Maras (2022). Preguntas con apoyo para recordar en entrevistas | Estudio observacional | Media | IDEA-04 |
+| EV-72 | Miksovsky (2026). Observar a las personas usuarias | Guía o divulgación | Media | P-04, INS-05, INS-06 |
 
 ## Informes de investigación
 
