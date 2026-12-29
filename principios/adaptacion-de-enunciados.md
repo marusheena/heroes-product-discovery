@@ -1,6 +1,6 @@
 ---
 estado: borrador
-ultima_revision: 2026-12-17
+ultima_revision: 2026-12-29
 responsable: Maruxa Moreira (PM)
 relacionados: [INS-01, INS-02, INS-10, INS-12]
 ---
@@ -65,7 +65,7 @@ Si no hay nada que contar (ni en el enunciado ni en los apuntes), en lugar de un
 Lo que el enunciado da por sobreentendido (que hay que usar el tema 3, que la respuesta va en una tabla, que hay que dar un ejemplo) se escribe. Solo lo que se deduce del enunciado: los puntos de una estructura salen del enunciado, nunca de la respuesta modelo.
 
 - **Por qué:** lo implícito obliga a inferir. En tres experimentos, lectores autistas generaban inferencias sobre la emoción de un personaje mientras leían, pero lo hacían peor que otros grupos cuando se les preguntaba de forma explícita por ella (Tirado y Saldaña, 2016). Otro estudio del mismo equipo, con seguimiento de la mirada, encontró la misma precisión en preguntas inferenciales que en el grupo de comparación, aunque con otra estrategia de lectura (Micai et al., 2017). La evidencia es mixta y se centra en emociones.
-- **Fuentes:** W3C, patrón "Explain Implied Content". EV-56 (Tirado y Saldaña, 2016). EV-57 (Micai et al., 2017). EV-58 (Rum et al., 2026), solo para una parte: las personas autistas no entienden peor las emociones ajenas, y los malentendidos van en las dos direcciones. Lo que cuesta, integrar el contexto que no se dice, lo sostienen EV-56 y EV-57.
+- **Fuentes:** W3C, patrón "Explain Implied Content". EV-56 (Tirado y Saldaña, 2016). EV-57 (Micai et al., 2017). EV-58 (Rum et al., 2026), solo para una parte: las personas autistas no entienden peor las emociones ajenas, y los malentendidos van en las dos direcciones. Lo que cuesta, integrar el contexto que no se dice, lo sostienen EV-56 y EV-57. EV-86 (Cannon et al., 2021), apoyo indirecto: en 47 estudios, las personas autistas detectaron peor una relación cuando la pista que la anuncia era poco visible. Decir lo implícito hace visible la pista. El estudio no trata de enunciados ni de lectura. No sirve para justificar que el cerebro autista "no rellena": esa hipótesis (EV-84) tiene poco apoyo (EV-87, EV-88).
 - **Confianza:** media.
 - **Cómo se comprueba:** revisión con LLM como juez: ¿hay algo que haya que saber para hacer el paso y que no está escrito?
 
@@ -186,7 +186,7 @@ Antes del primer paso, la pantalla dice cuántos pasos hay. El número lo cuenta
 La ficha tiene siempre la misma estructura: partes con elementos de contexto y de pasos, en el orden en que se leen. Dentro de una parte, los elementos se suman y no desaparecen. La frase para empezar y la pista son opcionales desde el system prompt 0.4 (R-14 y R-15), pero cuando aparecen van siempre en el mismo sitio. Mismo tipo de contenido, misma forma.
 
 - **Por qué:** contenedor predecible con contenido que cambia (INS-12). Los apoyos visuales que muestran expectativas y secuencias son práctica basada en evidencia.
-- **Fuentes:** INS-12. EV-43 (Steinbrenner et al., 2020), apoyos visuales.
+- **Fuentes:** INS-12. EV-43 (Steinbrenner et al., 2020), apoyos visuales. EV-86 (Cannon et al., 2021), apoyo indirecto: las personas autistas detectaron peor una relación cuando la pista que la anuncia era poco constante. Presentar siempre la misma estructura hace constante la pista. El estudio no trata de enunciados.
 - **Confianza:** alta.
 - **Cómo se comprueba:** regla automática sobre la estructura de salida: el JSON tiene las casillas y los tipos de elemento del formato. Hasta el system prompt 0.3 se comprobaba que todos los pasos tuvieran tres campos. En el proyecto 1, esa eval se sustituyó por la alarma de R-22 (decisión de la PM, 2026-12-10).
 

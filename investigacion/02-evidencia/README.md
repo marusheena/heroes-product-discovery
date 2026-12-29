@@ -86,6 +86,23 @@ Las fichas se añaden por tandas. Todas las fuentes que citan los insights tiene
 | EV-68 | Doble Equipo (2026). La regla de las 5 C | Guía o divulgación | Baja | IDEA-08 |
 | EV-69 | Norris y Maras (2022). Preguntas con apoyo para recordar en entrevistas | Estudio observacional | Media | IDEA-04 |
 | EV-72 | Miksovsky (2026). Observar a las personas usuarias | Guía o divulgación | Media | P-04, INS-05, INS-06 |
+| EV-73 | Huryn (2026). Agent harness | Guía o divulgación | Media | EV-67, P-08 |
+| EV-74 | Diamond (2013). Funciones ejecutivas | Revisión narrativa | Media | INS-01, INS-02, INS-04 |
+| EV-75 | Diamond y Ling (2016). Qué intervenciones mejoran las funciones ejecutivas | Revisión narrativa | Media | INS-01 |
+| EV-76 | Duckworth et al. (2011). MCII con adolescentes que preparan un examen | Ensayo controlado | Media | INS-02, INS-09, INS-12, INS-15 |
+| EV-77 | Oettingen et al. (2015). MCII y gestión del tiempo | Estudio experimental | Media | INS-12, INS-15 |
+| EV-78 | Gawrilow et al. (2013). MCII en alumnado con riesgo de TDAH | Ensayo controlado | Media | INS-02 |
+| EV-79 | Kretschmer et al. (2014). Planes "si pasa X, haré Y" en personas adultas autistas | Estudio experimental | Baja | INS-02, INS-12, INS-15 |
+| EV-80 | Park, Lu y Hedgcock (2017). Planificar hacia atrás frente a hacia delante | Estudio experimental | Media | INS-15, IDEA-07 |
+| EV-81 | Melby-Lervåg, Redick y Hulme (2016). Entrenar la memoria de trabajo no se traslada | Metaanálisis | Alta | INS-01 |
+| EV-82 | Habib et al. (2019). Memoria de trabajo en personas autistas | Metaanálisis | Alta | INS-01 |
+| EV-83 | Clark (2013). El cerebro como máquina de predicción | Revisión narrativa | Media | R-03 |
+| EV-84 | Pellicano y Burr (2012). Percepción autista y expectativas más débiles | Revisión narrativa | Baja | R-03 |
+| EV-85 | Van de Cruys et al. (2014). Errores de predicción demasiado precisos (HIPPEA) | Revisión narrativa | Baja | R-03, INS-12 |
+| EV-86 | Cannon et al. (2021). Predicción en el autismo: revisión sistemática | Revisión sistemática | Alta | R-03, R-12, INS-12 |
+| EV-87 | Angeletos Chrysaitis y Seriès (2023). Diez años de teorías bayesianas del autismo | Revisión sistemática | Alta | R-03 |
+| EV-88 | Manning et al. (2017). Ilusiones visuales en niñas y niños autistas | Estudio experimental | Media | EV-84 |
+| EV-89 | Simons y Rensink (2005). Ceguera al cambio | Revisión narrativa | Media | EV-83 |
 
 ## Informes de investigación
 
